@@ -14,4 +14,4 @@ jobs:
       contents: read
     with:
       coverpkg: ./...
-      golangci-lint-version: v2.11.4
+      golangci-lint-version: v2.16.0

@@ -4,6 +4,8 @@ import (
 	"bytes"
 	"encoding/json"
 	"errors"
+	"os"
+	"path/filepath"
 	"reflect"
 	"testing"
 
@@ -98,3 +100,24 @@ func (f fakeFieldError) Field() string       { return "field" }
 func (f fakeFieldError) StructField() string { return "Field" }
 func (f fakeFieldError) Value() interface{}  { return nil }
 func (f fakeFieldError) Type() reflect.Type  { return reflect.TypeOf("") }
+
+func TestLoadEnvFileIgnoresMissingFile(t *testing.T) {
+	err := loadEnvFile(filepath.Join(t.TempDir(), ".env"))
+	assert.NoError(t, err)
+}
+
+func TestLoadEnvFileReadsExistingFile(t *testing.T) {
+	path := filepath.Join(t.TempDir(), ".env")
+	require.NoError(t, os.WriteFile(path, []byte("API_REGISTER_TEST_ENV=uit-bestand\n"), 0o600))
+	t.Setenv("API_REGISTER_TEST_ENV", "")
+	require.NoError(t, os.Unsetenv("API_REGISTER_TEST_ENV"))
+
+	require.NoError(t, loadEnvFile(path))
+	assert.Equal(t, "uit-bestand", os.Getenv("API_REGISTER_TEST_ENV"))
+}
+
+func TestLoadEnvFileFailsOnUnreadableFile(t *testing.T) {
+	// Een map in plaats van een bestand: bestaat wel, maar is niet te lezen.
+	err := loadEnvFile(t.TempDir())
+	assert.Error(t, err)
+}

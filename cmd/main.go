@@ -111,8 +111,20 @@ func isValidationErr(err error) bool {
 	return errors.As(err, &verrs)
 }
 
+// loadEnvFile loads environment variables from path for local development. A
+// missing file is fine: in the cluster all configuration comes from the
+// deployment's environment. Existing environment variables take precedence.
+func loadEnvFile(path string) error {
+	err := godotenv.Load(path)
+	if errors.Is(err, os.ErrNotExist) {
+		return nil
+	}
+
+	return err
+}
+
 func main() {
-	envErr := godotenv.Load()
+	envErr := loadEnvFile(".env")
 	logger, err := newApplicationLogger(os.Stdout, os.Getenv("LOG_LEVEL"))
 	if err != nil {
 		fallbackLogger, _ := newApplicationLogger(os.Stdout, "info")

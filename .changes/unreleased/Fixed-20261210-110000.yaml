@@ -1,0 +1,3 @@
+kind: Fixed
+body: 'Naar Go 1.27.5 (go.mod en Docker-image `golang:1.27.5-bookworm`), golangci-lint v2.16.0 in CI, en Dependabot-updates: `go.yaml.in/yaml/v4` 4.0.0, `golang.org/x/mod` 0.43.0 en `github.com/pb33f/libopenapi` 0.45.2.'
+time: 2026-12-10T11:00:00.000000+01:00

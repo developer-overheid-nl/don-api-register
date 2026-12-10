@@ -50,3 +50,6 @@ logs/
 *.cover
 *.coverprofile
 coverage.out
+
+# Lokale configuratie; kopieer .env.example naar .env
+.env

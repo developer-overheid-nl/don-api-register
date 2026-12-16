@@ -11,7 +11,7 @@ require (
 	github.com/lib/pq v1.12.3
 	github.com/loopfz/gadgeto v0.11.6
 	github.com/pb33f/go-yaml v0.2.0
-	github.com/pb33f/libopenapi v0.45.3
+	github.com/pb33f/libopenapi v0.45.4
 	github.com/robfig/cron/v3 v3.0.1
 	github.com/stretchr/testify v1.12.1
 	github.com/teris-io/shortid v0.0.0-20220617161101-71ec9f2aa569

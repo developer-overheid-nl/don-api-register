@@ -16,7 +16,17 @@ API van het API register (apis.developer.overheid.nl)
    docker compose up -d
    ```
 
-2. Start de server:
+2. Maak een lokale configuratie aan. De standaardwaarden passen bij
+   `docker compose`:
+
+   ```bash
+   cp .env.example .env
+   ```
+
+   In het cluster komt alle configuratie uit de environment van de deployment;
+   `.env` zit niet in de image.
+
+3. Start de server:
 
    ```bash
    go run cmd/main.go

@@ -1,3 +1,0 @@
-kind: Fixed
-body: '`GET .../filters` stuurt bij een select-filter zonder opties nu `"options": []` mee in plaats van het veld weg te laten (don-register-common v0.5.1). Een zoekopdracht zonder resultaten liet de register-site daardoor crashen.'
-time: 2026-12-09T15:00:00+01:00

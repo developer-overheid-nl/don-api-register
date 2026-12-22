@@ -4,7 +4,7 @@ import (
 	"strings"
 
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
+	commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
 )
 
 func buildStatusGroup(p *models.ApiFiltersParams, counts *models.ApiFilterCounts) models.FilterGroup {

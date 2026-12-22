@@ -9,7 +9,6 @@ import (
 	problem "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/services"
-	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )
@@ -58,12 +57,10 @@ func TestRetrieveApiJsonLd_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/api-1", nil)
 	req.Header.Set("Accept", "application/ld+json")
-	ctx.Request = req
 
-	err := ctrl.RetrieveApiJsonLd(ctx, &models.ApiParams{Id: "api-1"})
+	err := ctrl.RetrieveApiJsonLd(w, req, &models.ApiParams{Id: "api-1"})
 	require.NoError(t, err)
 	assert.Equal(t, 200, w.Code)
 	assert.Contains(t, w.Header().Get("Content-Type"), "application/ld+json")
@@ -92,12 +89,10 @@ func TestRetrieveApiJsonLd_NotFound(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/missing", nil)
 	req.Header.Set("Accept", "application/ld+json")
-	ctx.Request = req
 
-	err := ctrl.RetrieveApiJsonLd(ctx, &models.ApiParams{Id: "missing"})
+	err := ctrl.RetrieveApiJsonLd(w, req, &models.ApiParams{Id: "missing"})
 	apiErr, ok := err.(problem.APIError)
 	require.True(t, ok)
 	assert.Equal(t, 404, apiErr.Status)

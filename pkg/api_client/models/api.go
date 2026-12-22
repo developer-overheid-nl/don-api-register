@@ -18,7 +18,7 @@ import (
 	"unicode"
 	"unicode/utf8"
 
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
 )
 
 const SummaryMaxLength = 180
@@ -268,30 +268,30 @@ type ApiDetailJsonLd struct {
 
 type ApiPost struct {
 	Id              string  `json:"id,omitempty"`
-	OasUrl          string  `json:"oasUrl" binding:"required_without=OasBody,omitempty,url"`
-	OasBody         string  `json:"oasBody,omitempty" binding:"required_without=OasUrl"`
+	OasUrl          string  `json:"oasUrl"`
+	OasBody         string  `json:"oasBody,omitempty"`
 	ArazzoUrl       string  `json:"arazzoUrl,omitempty"`
 	ArazzoBody      string  `json:"arazzoBody,omitempty"`
-	OrganisationUri string  `json:"organisationUri" binding:"required,url"`
+	OrganisationUri string  `json:"organisationUri"`
 	Contact         Contact `json:"contact"`
 }
 
 type ApiParams struct {
-	Id string `path:"id"`
+	Id string
 }
 
 type ApiOasParams struct {
-	Id      string `path:"id"`
-	Version string `path:"version"`
+	Id      string
+	Version string
 }
 
 type UpdateApiInput struct {
-	Id              string         `path:"id"` // <-- uit path param
-	OasUrl          string         `json:"oasUrl" binding:"required_without_all=OasBody Sunset Deprecated,omitempty,url"`
-	OasBody         string         `json:"oasBody,omitempty" binding:"required_without_all=OasUrl Sunset Deprecated"`
+	Id              string         `json:"-"` // uit het pad
+	OasUrl          string         `json:"oasUrl"`
+	OasBody         string         `json:"oasBody,omitempty"`
 	ArazzoUrl       string         `json:"arazzoUrl,omitempty"`
 	ArazzoBody      string         `json:"arazzoBody,omitempty"`
-	OrganisationUri string         `json:"organisationUri" binding:"required,url"`
+	OrganisationUri string         `json:"organisationUri"`
 	Contact         Contact        `json:"contact"`
 	Sunset          OptionalString `json:"sunset,omitempty"`
 	Deprecated      OptionalString `json:"deprecated,omitempty"`
@@ -304,6 +304,6 @@ type OrganisationSummary struct {
 }
 
 type OrganisationInput struct {
-	Uri   string `json:"uri" binding:"required"`
+	Uri   string `json:"uri"`
 	Label string `json:"label,omitempty"`
 }

@@ -16,7 +16,7 @@ import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/tools"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/testutil"
-	commonlogging "github.com/developer-overheid-nl/don-register-common/logging"
+	commonlogging "github.com/developer-overheid-nl/don-register-common/v2/logging"
 	"github.com/pb33f/libopenapi"
 	v3 "github.com/pb33f/libopenapi/datamodel/high/v3"
 	"github.com/stretchr/testify/assert"

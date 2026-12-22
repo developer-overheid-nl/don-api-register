@@ -2,7 +2,7 @@ package database
 
 import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	commondatabase "github.com/developer-overheid-nl/don-register-common/database"
+	commondatabase "github.com/developer-overheid-nl/don-register-common/v2/database"
 	"gorm.io/gorm"
 )
 

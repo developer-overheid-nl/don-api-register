@@ -14,7 +14,6 @@ import (
 	problem "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/services"
-	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
 )
 
@@ -140,11 +139,9 @@ func TestGetOas_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/api-1/oas/3.1.json", nil)
-	ctx.Request = req
 
-	err := ctrl.GetOas(ctx, &models.ApiOasParams{
+	err := ctrl.GetOas(w, req, &models.ApiOasParams{
 		Id:      "api-1",
 		Version: "3.1.json",
 	})
@@ -182,10 +179,9 @@ func TestGetApiFeed_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
-	ctx.Request = httptest.NewRequest("GET", "/v1/apis/api-1/feed.rss", nil)
+	req := httptest.NewRequest("GET", "/v1/apis/api-1/feed.rss", nil)
 
-	err := ctrl.GetApiFeed(ctx, &models.ApiParams{Id: "api-1"})
+	err := ctrl.GetApiFeed(w, req, &models.ApiParams{Id: "api-1"})
 	assert.NoError(t, err)
 	assert.Equal(t, 200, w.Code)
 	assert.Equal(t, "application/rss+xml; charset=utf-8", w.Header().Get("Content-Type"))
@@ -219,11 +215,9 @@ func TestGetOas_AllowsPatchVersion(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/api-1/oas/3.0.3.yaml", nil)
-	ctx.Request = req
 
-	err := ctrl.GetOas(ctx, &models.ApiOasParams{
+	err := ctrl.GetOas(w, req, &models.ApiOasParams{
 		Id:      "api-1",
 		Version: "3.0.3.yaml",
 	})
@@ -238,11 +232,9 @@ func TestGetOas_InvalidFormat(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/api-1/oas/3.0", nil)
-	ctx.Request = req
 
-	err := ctrl.GetOas(ctx, &models.ApiOasParams{
+	err := ctrl.GetOas(w, req, &models.ApiOasParams{
 		Id:      "api-1",
 		Version: "3.0",
 	})
@@ -276,13 +268,11 @@ func TestListApis_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis?page=3&perPage=7", nil)
 	req.Host = "host"
-	ctx.Request = req
-	ctx.Set("FullPath", "/v1/apis")
+	req.Pattern = "GET /v1/apis"
 
-	resp, err := ctrl.ListApis(ctx, &models.ListApisParams{Page: 3, PerPage: 7})
+	resp, err := ctrl.ListApis(w, req, &models.ListApisParams{Page: 3, PerPage: 7})
 	assert.NoError(t, err)
 	assert.NotNil(t, resp)
 	assert.Len(t, resp, 2)
@@ -313,13 +303,11 @@ func TestSearchApis_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
 	req := httptest.NewRequest("GET", "/v1/apis/_search?q=title", nil)
 	req.Host = "host"
-	ctx.Request = req
-	ctx.Set("FullPath", "/v1/apis/_search")
+	req.Pattern = "GET /v1/apis/_search"
 
-	resp, err := ctrl.SearchApis(ctx, &models.ListApisSearchParams{Query: "title"})
+	resp, err := ctrl.SearchApis(w, req, &models.ListApisSearchParams{Query: "title"})
 	assert.NoError(t, err)
 	if assert.Len(t, resp, 1) {
 		assert.Equal(t, "a1", resp[0].Id)
@@ -353,12 +341,10 @@ func TestRetrieveApi_Handler(t *testing.T) {
 	ctrl1 := NewAPIsAPIController(svc1)
 
 	w := httptest.NewRecorder()
-	ctx1, _ := gin.CreateTestContext(w)
 	req1 := httptest.NewRequest("GET", "/v1/apis/id1", nil)
 	req1.Host = "host"
-	ctx1.Request = req1
 
-	resp1, err1 := ctrl1.RetrieveApi(ctx1, &models.ApiParams{Id: "id1"})
+	resp1, err1 := ctrl1.RetrieveApi(w, req1, &models.ApiParams{Id: "id1"})
 	assert.NoError(t, err1)
 	assert.NotNil(t, resp1)
 	assert.Equal(t, "id1", resp1.Id)
@@ -371,12 +357,10 @@ func TestRetrieveApi_Handler(t *testing.T) {
 	svc2 := services.NewAPIsAPIService(repo2)
 	ctrl2 := NewAPIsAPIController(svc2)
 
-	ctx2, _ := gin.CreateTestContext(w)
 	req2 := httptest.NewRequest("GET", "/v1/apis/missing", nil)
 	req2.Host = "host"
-	ctx2.Request = req2
 
-	resp2, err2 := ctrl2.RetrieveApi(ctx2, &models.ApiParams{Id: "missing"})
+	resp2, err2 := ctrl2.RetrieveApi(w, req2, &models.ApiParams{Id: "missing"})
 	assert.Error(t, err2)
 	assert.Nil(t, resp2)
 }
@@ -390,9 +374,9 @@ func TestCreateApiFromOas_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
+	req := httptest.NewRequest("POST", "/v1/apis", nil)
 	body := &models.ApiPost{OasUrl: "u", OrganisationUri: "https://example.org"}
-	resp, err := ctrl.CreateApiFromOas(ctx, body)
+	resp, err := ctrl.CreateApiFromOas(w, req, body)
 	assert.Nil(t, resp)
 	assert.Error(t, err)
 }
@@ -406,11 +390,10 @@ func TestUpdateApi_Handler(t *testing.T) {
 	ctrl1 := NewAPIsAPIController(svc1)
 
 	w := httptest.NewRecorder()
-	ctx1, _ := gin.CreateTestContext(w)
-	ctx1.Request = httptest.NewRequest("PUT", "/v1/apis", nil)
+	req1 := httptest.NewRequest("PUT", "/v1/apis", nil)
 
 	input := &models.UpdateApiInput{OasUrl: "u", OrganisationUri: "https://example.org"}
-	resp1, err1 := ctrl1.UpdateApi(ctx1, input)
+	resp1, err1 := ctrl1.UpdateApi(w, req1, input)
 	assert.Error(t, err1)
 	assert.Nil(t, resp1)
 
@@ -429,9 +412,8 @@ func TestUpdateApi_Handler(t *testing.T) {
 	svc2 := services.NewAPIsAPIService(repo2)
 	ctrl2 := NewAPIsAPIController(svc2)
 
-	ctx2, _ := gin.CreateTestContext(w)
-	ctx2.Request = httptest.NewRequest("PUT", "/v1/apis/a1", nil)
-	ctx2.Params = gin.Params{{Key: "id", Value: "a1"}}
+	req2 := httptest.NewRequest("PUT", "/v1/apis/a1", nil)
+	req2.SetPathValue("id", "a1")
 
 	// serve a valid OAS so the update can succeed
 	spec := `{
@@ -464,7 +446,7 @@ func TestUpdateApi_Handler(t *testing.T) {
 	defer oasSrv.Close()
 
 	input2 := &models.UpdateApiInput{OasUrl: oasSrv.URL, OrganisationUri: "https://example.org"}
-	resp2, err2 := ctrl2.UpdateApi(ctx2, input2)
+	resp2, err2 := ctrl2.UpdateApi(w, req2, input2)
 	assert.NoError(t, err2)
 	assert.NotNil(t, resp2)
 }
@@ -482,10 +464,9 @@ func TestListOrganisations_Handler(t *testing.T) {
 	ctrl := NewAPIsAPIController(svc)
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
-	ctx.Request = httptest.NewRequest("GET", "/v1/organisations", nil)
+	req := httptest.NewRequest("GET", "/v1/organisations", nil)
 
-	result, err := ctrl.ListOrganisations(ctx)
+	result, err := ctrl.ListOrganisations(w, req, nil)
 	assert.NoError(t, err)
 	assert.Len(t, result, 2)
 	assert.Equal(t, "Org 1", result[0].Label)
@@ -509,10 +490,9 @@ func TestCreateOrganisation_Handler(t *testing.T) {
 	t.Cleanup(func() { httpclient.HTTPClient = prevClient })
 
 	w := httptest.NewRecorder()
-	ctx, _ := gin.CreateTestContext(w)
-	ctx.Request = httptest.NewRequest("POST", "/v1/organisations", nil)
+	req := httptest.NewRequest("POST", "/v1/organisations", nil)
 	body := &models.OrganisationInput{Uri: "https://identifier.overheid.nl/tooi/id/org/handler"}
-	res, err := ctrl.CreateOrganisation(ctx, body)
+	res, err := ctrl.CreateOrganisation(w, req, body)
 	assert.NoError(t, err)
 	assert.Equal(t, saved.Uri, res.Uri)
 }

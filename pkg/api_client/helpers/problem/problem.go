@@ -3,7 +3,7 @@ package problem
 import (
 	"net/http"
 
-	commonproblem "github.com/developer-overheid-nl/don-register-common/problem"
+	commonproblem "github.com/developer-overheid-nl/don-register-common/v2/problem"
 )
 
 type InvalidParam = commonproblem.InvalidParam

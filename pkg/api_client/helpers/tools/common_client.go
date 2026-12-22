@@ -12,7 +12,7 @@ import (
 	"strings"
 
 	httpclient "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/httpclient"
-	"github.com/developer-overheid-nl/don-register-common/env"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
 )
 
 const maxToolsResponseBytes int64 = 20 << 20

@@ -8,6 +8,7 @@ import (
 	"log/slog"
 	"net/http"
 	"net/http/httptest"
+	"path/filepath"
 	"strings"
 	"sync/atomic"
 	"testing"
@@ -16,7 +17,7 @@ import (
 	problem "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/repositories"
-	commonlogging "github.com/developer-overheid-nl/don-register-common/logging"
+	commonlogging "github.com/developer-overheid-nl/don-register-common/v2/logging"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"golang.org/x/time/rate"
@@ -54,8 +55,13 @@ func TestHarvestErrorFallsBackToCauseText(t *testing.T) {
 func newHarvesterTestService(t *testing.T) (*HarvesterService, repositories.ApiRepository) {
 	t.Helper()
 
-	db, err := gorm.Open(sqlite.Open("file::memory:?cache=shared"), &gorm.Config{})
+	// Een eigen database per test: een gedeelde in-memory database
+	// (cache=shared) hield data vast tussen tests en herhalingen.
+	db, err := gorm.Open(sqlite.Open(filepath.Join(t.TempDir(), "harvester.db")), &gorm.Config{})
 	require.NoError(t, err)
+	sqlDB, err := db.DB()
+	require.NoError(t, err)
+	t.Cleanup(func() { _ = sqlDB.Close() })
 	require.NoError(t, db.AutoMigrate(
 		&models.Api{},
 		&models.Organisation{},

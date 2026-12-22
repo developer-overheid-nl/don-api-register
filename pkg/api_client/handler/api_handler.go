@@ -3,6 +3,7 @@ package handler
 import (
 	"errors"
 	"fmt"
+	"net/http"
 	"strconv"
 	"strings"
 
@@ -10,7 +11,6 @@ import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/util"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/services"
-	"github.com/gin-gonic/gin"
 )
 
 // APIsAPIController binds HTTP requests to the APIsAPIService
@@ -24,48 +24,48 @@ func NewAPIsAPIController(s *services.APIsAPIService) *APIsAPIController {
 }
 
 // ListApis handles GET /apis
-func (c *APIsAPIController) ListApis(ctx *gin.Context, p *models.ListApisParams) ([]models.ApiSummary, error) {
+func (c *APIsAPIController) ListApis(w http.ResponseWriter, r *http.Request, p *models.ListApisParams) ([]models.ApiSummary, error) {
 	if p.Page < 1 {
 		p.Page = 1
 	}
 	if p.PerPage < 1 {
 		p.PerPage = 10
 	}
-	p.BaseURL = ctx.FullPath()
-	apis, pagination, err := c.Service.ListApis(ctx.Request.Context(), p)
+	p.BaseURL = routePath(r)
+	apis, pagination, err := c.Service.ListApis(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	util.SetPaginationHeaders(ctx.Request, ctx.Header, pagination)
+	util.SetPaginationHeaders(r, w.Header().Set, pagination)
 
 	return apis, nil
 }
 
 // ListApiFilters handles GET /apis/filters
-func (c *APIsAPIController) ListApiFilters(ctx *gin.Context, p *models.ApiFiltersParams) ([]models.FilterGroup, error) {
-	return c.Service.GetApiFilters(ctx.Request.Context(), p)
+func (c *APIsAPIController) ListApiFilters(_ http.ResponseWriter, r *http.Request, p *models.ApiFiltersParams) ([]models.FilterGroup, error) {
+	return c.Service.GetApiFilters(r.Context(), p)
 }
 
 // SearchApis handles GET /apis/_search
-func (c *APIsAPIController) SearchApis(ctx *gin.Context, p *models.ListApisSearchParams) ([]models.ApiSummary, error) {
+func (c *APIsAPIController) SearchApis(w http.ResponseWriter, r *http.Request, p *models.ListApisSearchParams) ([]models.ApiSummary, error) {
 	if p.Page < 1 {
 		p.Page = 1
 	}
 	if p.PerPage < 1 {
 		p.PerPage = 10
 	}
-	p.BaseURL = ctx.FullPath()
-	results, pagination, err := c.Service.SearchApis(ctx.Request.Context(), p)
+	p.BaseURL = routePath(r)
+	results, pagination, err := c.Service.SearchApis(r.Context(), p)
 	if err != nil {
 		return nil, err
 	}
-	util.SetPaginationHeaders(ctx.Request, ctx.Header, pagination)
+	util.SetPaginationHeaders(r, w.Header().Set, pagination)
 	return results, nil
 }
 
 // RetrieveApi handles GET /apis/:id
-func (c *APIsAPIController) RetrieveApi(ctx *gin.Context, params *models.ApiParams) (*models.ApiDetail, error) {
-	api, err := c.Service.RetrieveApi(ctx.Request.Context(), params.Id)
+func (c *APIsAPIController) RetrieveApi(_ http.ResponseWriter, r *http.Request, params *models.ApiParams) (*models.ApiDetail, error) {
+	api, err := c.Service.RetrieveApi(r.Context(), params.Id)
 	if err != nil {
 		return nil, err
 	}
@@ -76,26 +76,26 @@ func (c *APIsAPIController) RetrieveApi(ctx *gin.Context, params *models.ApiPara
 }
 
 // GetApiFeed handles GET /apis/:id/feed.rss
-func (c *APIsAPIController) GetApiFeed(ctx *gin.Context, params *models.ApiParams) error {
+func (c *APIsAPIController) GetApiFeed(w http.ResponseWriter, r *http.Request, params *models.ApiParams) error {
 	frontendURL := util.FrontendAPIURL(params.Id)
-	data, err := c.Service.GetApiFeed(ctx.Request.Context(), params.Id, frontendURL)
+	data, err := c.Service.GetApiFeed(r.Context(), params.Id, frontendURL)
 	if err != nil {
 		return err
 	}
 	if data == nil {
 		return problem.NewNotFound(params.Id, "Api not found")
 	}
-	ctx.Data(200, "application/rss+xml; charset=utf-8", data)
+	writeData(w, http.StatusOK, "application/rss+xml; charset=utf-8", data)
 	return nil
 }
 
 // ListLintResults handles GET /lint-results
-func (c *APIsAPIController) ListLintResults(ctx *gin.Context) ([]models.LintResult, error) {
-	return c.Service.ListLintResults(ctx.Request.Context())
+func (c *APIsAPIController) ListLintResults(_ http.ResponseWriter, r *http.Request, _ *struct{}) ([]models.LintResult, error) {
+	return c.Service.ListLintResults(r.Context())
 }
 
 // CreateApiFromOas handles POST /apis
-func (c *APIsAPIController) CreateApiFromOas(ctx *gin.Context, body *models.ApiPost) (*models.ApiSummary, error) {
+func (c *APIsAPIController) CreateApiFromOas(_ http.ResponseWriter, _ *http.Request, body *models.ApiPost) (*models.ApiSummary, error) {
 	created, err := c.Service.CreateApiFromOas(*body)
 	if err != nil {
 		return nil, err
@@ -104,8 +104,8 @@ func (c *APIsAPIController) CreateApiFromOas(ctx *gin.Context, body *models.ApiP
 }
 
 // UpdateApi handles PUT /apis/:id
-func (c *APIsAPIController) UpdateApi(ctx *gin.Context, body *models.UpdateApiInput) (*models.ApiSummary, error) {
-	updated, err := c.Service.UpdateOasUri(ctx.Request.Context(), body)
+func (c *APIsAPIController) UpdateApi(_ http.ResponseWriter, r *http.Request, body *models.UpdateApiInput) (*models.ApiSummary, error) {
+	updated, err := c.Service.UpdateOasUri(r.Context(), body)
 	if errors.Is(err, services.ErrNeedsPost) {
 		return nil, problem.NewNotFound(body.OasUrl, fmt.Sprintf("'%s' moet als nieuwe API geregistreerd worden via POST en de oude API als deprecated worden gemarkeerd", body.OasUrl),
 			problem.InvalidParam{Name: "oasUrl", Reason: "Deze URI is nieuw of significant gewijzigd"},
@@ -118,12 +118,12 @@ func (c *APIsAPIController) UpdateApi(ctx *gin.Context, body *models.UpdateApiIn
 }
 
 // ListOrganisations handles GET /organisations
-func (c *APIsAPIController) ListOrganisations(ctx *gin.Context) ([]models.OrganisationSummary, error) {
-	orgs, total, err := c.Service.ListOrganisations(ctx.Request.Context())
+func (c *APIsAPIController) ListOrganisations(w http.ResponseWriter, r *http.Request, _ *struct{}) ([]models.OrganisationSummary, error) {
+	orgs, total, err := c.Service.ListOrganisations(r.Context())
 	if err != nil {
 		return nil, err
 	}
-	ctx.Header("Total-Count", fmt.Sprintf("%d", total))
+	w.Header().Set("Total-Count", strconv.Itoa(total))
 	// Convert []models.Organisation to []models.OrganisationSummary
 	orgSummaries := make([]models.OrganisationSummary, len(orgs))
 	for i, org := range orgs {
@@ -141,8 +141,8 @@ func (c *APIsAPIController) ListOrganisations(ctx *gin.Context) ([]models.Organi
 }
 
 // CreateOrganisation handles POST /organisations
-func (c *APIsAPIController) CreateOrganisation(ctx *gin.Context, body *models.OrganisationInput) (*models.Organisation, error) {
-	created, err := c.Service.CreateOrganisation(ctx.Request.Context(), &models.Organisation{
+func (c *APIsAPIController) CreateOrganisation(_ http.ResponseWriter, r *http.Request, body *models.OrganisationInput) (*models.Organisation, error) {
+	created, err := c.Service.CreateOrganisation(r.Context(), &models.Organisation{
 		Uri:   body.Uri,
 		Label: body.Label,
 	})
@@ -153,8 +153,8 @@ func (c *APIsAPIController) CreateOrganisation(ctx *gin.Context, body *models.Or
 }
 
 // GetPostman handles GET /apis/:id/postman
-func (c *APIsAPIController) GetPostman(ctx *gin.Context, params *models.ApiParams) error {
-	art, err := c.Service.GetArtifact(ctx.Request.Context(), params.Id, "postman")
+func (c *APIsAPIController) GetPostman(w http.ResponseWriter, r *http.Request, params *models.ApiParams) error {
+	art, err := c.Service.GetArtifact(r.Context(), params.Id, "postman")
 	if err != nil {
 		return err
 	}
@@ -162,21 +162,21 @@ func (c *APIsAPIController) GetPostman(ctx *gin.Context, params *models.ApiParam
 		return problem.NewNotFound(params.Id, "Postman artifact not found")
 	}
 	if art.ContentType != "" {
-		ctx.Header("Content-Type", art.ContentType)
+		w.Header().Set("Content-Type", art.ContentType)
 	}
 	if art.Filename != "" {
-		ctx.Header("Content-Disposition", fmt.Sprintf("attachment; filename=\"%s\"", art.Filename))
+		w.Header().Set("Content-Disposition", fmt.Sprintf("attachment; filename=\"%s\"", art.Filename))
 	}
-	ctx.Data(200, art.ContentType, art.Data)
+	writeData(w, http.StatusOK, art.ContentType, art.Data)
 	return nil
 }
 
-func (c *APIsAPIController) GetOas(ctx *gin.Context, params *models.ApiOasParams) error {
+func (c *APIsAPIController) GetOas(w http.ResponseWriter, r *http.Request, params *models.ApiOasParams) error {
 	version, format, err := parseOASVersionAndFormat(strings.TrimSpace(params.Version))
 	if err != nil {
 		return problem.NewBadRequest(params.Version, err.Error())
 	}
-	art, err := c.Service.GetOasDocument(ctx.Request.Context(), params.Id, version, format)
+	art, err := c.Service.GetOasDocument(r.Context(), params.Id, version, format)
 	if err != nil {
 		return err
 	}
@@ -184,18 +184,18 @@ func (c *APIsAPIController) GetOas(ctx *gin.Context, params *models.ApiOasParams
 		return problem.NewNotFound(params.Id, "OAS artifact not found")
 	}
 	if art.ContentType != "" {
-		ctx.Header("Content-Type", art.ContentType)
+		w.Header().Set("Content-Type", art.ContentType)
 	}
 	if art.Filename != "" {
-		ctx.Header("Content-Disposition", fmt.Sprintf("attachment; filename=\"%s\"", art.Filename))
+		w.Header().Set("Content-Disposition", fmt.Sprintf("attachment; filename=\"%s\"", art.Filename))
 	}
 	if art.Version != "" {
-		ctx.Header("OAS-Version", art.Version)
+		w.Header().Set("OAS-Version", art.Version)
 	}
 	if art.Source != "" {
-		ctx.Header("OAS-Source", art.Source)
+		w.Header().Set("OAS-Source", art.Source)
 	}
-	ctx.Data(200, art.ContentType, art.Data)
+	writeData(w, http.StatusOK, art.ContentType, art.Data)
 	return nil
 }
 
@@ -266,4 +266,22 @@ func normalizeOASVersion(version string) (string, error) {
 		return "", fmt.Errorf("ondersteunde versies zijn 3.0 en 3.1")
 	}
 	return fmt.Sprintf("3.%d", minorInt), nil
+}
+
+// routePath geeft het routepatroon zonder methode, zoals gin's FullPath.
+func routePath(r *http.Request) string {
+	if _, path, ok := strings.Cut(r.Pattern, " "); ok {
+		return path
+	}
+	return r.Pattern
+}
+
+// writeData schrijft data met status, zoals gin's c.Data: een eerder gezet
+// Content-Type blijft staan, anders wordt contentType gebruikt.
+func writeData(w http.ResponseWriter, status int, contentType string, data []byte) {
+	if len(w.Header()["Content-Type"]) == 0 {
+		w.Header()["Content-Type"] = []string{contentType}
+	}
+	w.WriteHeader(status)
+	_, _ = w.Write(data)
 }

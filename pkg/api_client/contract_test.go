@@ -22,7 +22,6 @@ import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/repositories"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/services"
-	"github.com/gin-gonic/gin"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 	"gorm.io/driver/sqlite"
@@ -280,6 +279,8 @@ func contractCases() []contractCase {
 		{name: "api registreren verkeerd json-type", method: "POST", path: "/v1/apis", headers: jsonCT, body: `{"oasUrl":5}`},
 		{name: "api registreren zonder content-type", method: "POST", path: "/v1/apis",
 			body: `{"oasBody":` + string(specBody) + `,"organisationUri":"` + orgA + `"}`},
+		{name: "api registreren grote body", method: "POST", path: "/v1/apis", headers: jsonCT,
+			body: `{"oasBody":` + string(specBody) + `,"organisationUri":"` + orgA + `","x":"` + strings.Repeat("a", 2<<20) + `"}`},
 		{name: "api registreren met eigen id", method: "POST", path: "/v1/apis", headers: jsonCT,
 			body: `{"id":"eigen-id","oasBody":` + string(specBody) + `,"organisationUri":"` + orgA + `"}`},
 
@@ -385,8 +386,6 @@ func contractCases() []contractCase {
 // headers en body, ook voor foutgevallen, CORS en routering. De verwachte
 // responses staan in testdata/contract.golden.json.
 func TestContract(t *testing.T) {
-	gin.SetMode(gin.TestMode)
-	setupErrorHook()
 	// Geen achtergrondwerk naar buiten: tools en Typesense staan uit.
 	t.Setenv("TOOLS_API_ENDPOINT", "")
 	t.Setenv("TYPESENSE_ENDPOINT", "")

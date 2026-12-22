@@ -6,7 +6,7 @@ import (
 
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	"github.com/developer-overheid-nl/don-register-common/shortid"
+	"github.com/developer-overheid-nl/don-register-common/v2/shortid"
 	"github.com/google/uuid"
 	yaml "github.com/pb33f/go-yaml"
 	v3 "github.com/pb33f/libopenapi/datamodel/high/v3"

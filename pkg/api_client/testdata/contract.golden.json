@@ -5,17 +5,20 @@
       "Allow": [
         "GET, PUT"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "DELETE apis": {
     "status": 405,
@@ -23,17 +26,20 @@
       "Allow": [
         "GET, POST"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "HEAD apis": {
     "status": 405,
@@ -41,11 +47,14 @@
       "Allow": [
         "GET, POST"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
@@ -59,32 +68,38 @@
       "Allow": [
         "GET, POST"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "OPTIONS zonder origin onbekend pad": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "PATCH api": {
     "status": 405,
@@ -92,32 +107,38 @@
       "Allow": [
         "GET, PUT"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "PATCH onbekend pad": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "POST apis slash": {
     "status": 307,
@@ -140,17 +161,20 @@
       "Allow": [
         "GET"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "POST filters": {
     "status": 405,
@@ -158,17 +182,20 @@
       "Allow": [
         "GET, PUT"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "POST lint-results": {
     "status": 405,
@@ -176,17 +203,20 @@
       "Allow": [
         "GET"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "PUT _search": {
     "status": 404,
@@ -230,17 +260,20 @@
       "Allow": [
         "GET, POST"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "api": {
     "status": 200,
@@ -733,6 +766,24 @@
       ]
     },
     "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"kan API niet opslaan: api bestaat al\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"kan API niet opslaan: api bestaat al\"}]}"
+  },
+  "api registreren grote body": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
   },
   "api registreren leeg object": {
     "status": 400,
@@ -2411,17 +2462,20 @@
       "Access-Control-Expose-Headers": [
         "Api-Version"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "cors 405": {
     "status": 405,
@@ -2435,17 +2489,20 @@
       "Allow": [
         "GET, POST"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "cors GET": {
     "status": 200,
@@ -2783,17 +2840,20 @@
   "dubbele slash": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "feed": {
     "status": 200,
@@ -2972,32 +3032,38 @@
   "health": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "hoofdletters": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "lint-results": {
     "status": 200,
@@ -3353,32 +3419,38 @@
   "oas zonder versie": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "onbekend pad": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "openapi.json": {
     "status": 200,
@@ -3422,17 +3494,20 @@
       "Allow": [
         "GET, HEAD"
       ],
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "405 method not allowed"
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
   },
   "openapi.json slash": {
     "status": 301,
@@ -3917,17 +3992,20 @@
   "root": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "search": {
     "status": 200,
@@ -4109,31 +4187,37 @@
   "v1": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   },
   "v1 health": {
     "status": 404,
     "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
       "Content-Length": [
         "\u003clength\u003e"
       ],
       "Content-Type": [
-        "text/plain"
+        "application/problem+json"
       ],
       "Date": [
         "\u003ctime\u003e"
       ]
     },
-    "body": "404 page not found"
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
   }
 }

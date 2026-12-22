@@ -1,6 +1,6 @@
 package models
 
-import commonfilters "github.com/developer-overheid-nl/don-register-common/filters"
+import commonfilters "github.com/developer-overheid-nl/don-register-common/v2/filters"
 
 type FilterOption = commonfilters.FilterOption
 
@@ -17,14 +17,14 @@ type ApiFilterCounts struct {
 }
 
 type ApiFiltersParams struct {
-	Organisation []string `query:"organisation"`
-	Query        string   `query:"q"`
-	Ids          *string  `query:"ids"`
-	Status       []string `query:"status"`
-	OasVersion   []string `query:"oasVersion"`
-	Version      []string `query:"version"`
-	AdrScore     []string `query:"adrScore"`
-	Auth         []string `query:"auth"`
+	Organisation []string
+	Query        string
+	Ids          *string
+	Status       []string
+	OasVersion   []string
+	Version      []string
+	AdrScore     []string
+	Auth         []string
 }
 
 var LifecycleStatusLabels = map[string][2]string{

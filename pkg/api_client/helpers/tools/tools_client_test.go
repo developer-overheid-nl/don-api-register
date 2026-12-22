@@ -39,12 +39,23 @@ func TestBuildToolsURL(t *testing.T) {
 }
 
 func TestBuildToolsURLRequiresEndpoint(t *testing.T) {
-	t.Setenv("TOOLS_API_ENDPOINT", "")
+	for _, value := range []string{"", "   "} {
+		t.Setenv("TOOLS_API_ENDPOINT", value)
 
-	_, err := buildToolsURL("oas/bundle")
+		_, err := buildToolsURL("oas/bundle")
 
-	require.Error(t, err)
-	assert.Contains(t, err.Error(), "missing TOOLS_API_ENDPOINT")
+		require.Error(t, err)
+		assert.Contains(t, err.Error(), "missing TOOLS_API_ENDPOINT")
+	}
+}
+
+func TestBuildToolsURLTrimsEndpoint(t *testing.T) {
+	t.Setenv("TOOLS_API_ENDPOINT", "  https://tools.example.org/base/  ")
+
+	got, err := buildToolsURL("oas/bundle")
+
+	require.NoError(t, err)
+	assert.Equal(t, "https://tools.example.org/base/oas/bundle", got.String())
 }
 
 func TestDoToolsJSONRequestSendsHeadersAndPayload(t *testing.T) {

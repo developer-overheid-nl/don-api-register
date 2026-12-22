@@ -16,13 +16,11 @@ import (
 	util "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/util"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	commondatabase "github.com/developer-overheid-nl/don-register-common/database"
+	"github.com/developer-overheid-nl/don-register-common/env"
 	commonlogging "github.com/developer-overheid-nl/don-register-common/logging"
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator/v10"
 	"github.com/loopfz/gadgeto/tonic"
-
-	"github.com/joho/godotenv"
-	_ "github.com/lib/pq"
 
 	api "github.com/developer-overheid-nl/don-api-register/pkg/api_client"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/database"
@@ -111,20 +109,10 @@ func isValidationErr(err error) bool {
 	return errors.As(err, &verrs)
 }
 
-// loadEnvFile loads environment variables from path for local development. A
-// missing file is fine: in the cluster all configuration comes from the
-// deployment's environment. Existing environment variables take precedence.
-func loadEnvFile(path string) error {
-	err := godotenv.Load(path)
-	if errors.Is(err, os.ErrNotExist) {
-		return nil
-	}
-
-	return err
-}
-
 func main() {
-	envErr := loadEnvFile(".env")
+	// Lokaal ontwikkelen: .env is optioneel; in het cluster komt alle
+	// configuratie uit de omgeving en gaan bestaande variabelen voor.
+	envErr := env.Load(".env")
 	logger, err := newApplicationLogger(os.Stdout, os.Getenv("LOG_LEVEL"))
 	if err != nil {
 		fallbackLogger, _ := newApplicationLogger(os.Stdout, "info")

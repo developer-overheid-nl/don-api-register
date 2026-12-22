@@ -1,0 +1,3 @@
+kind: Security
+body: '`golang.org/x/net` bijgewerkt naar v0.64.0 vanwege GO-2026-7051.'
+time: 2026-12-22T14:01:00+01:00

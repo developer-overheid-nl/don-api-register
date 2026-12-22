@@ -112,6 +112,9 @@ func TestBuildApiAndUpdateApiFromSpec(t *testing.T) {
 	api := BuildApi(spec, body, "Example Org")
 
 	require.NotEmpty(t, api.Id)
+	// Zelfde formaat als de bestaande ID's: 9 URL-veilige tekens.
+	assert.Regexp(t, `^[0-9A-Za-z_-]{9}$`, api.Id)
+	assert.NotEqual(t, api.Id, BuildApi(spec, body, "Example Org").Id)
 	assert.Equal(t, "Spec title", api.Title)
 	assert.Equal(t, "Spec description", api.Summary)
 	assert.Equal(t, "**Spec** description", api.Description)

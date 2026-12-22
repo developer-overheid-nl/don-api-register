@@ -14,7 +14,6 @@ const (
 	refreshHour   = 7
 	refreshMinute = 0
 	runTimeout    = 120 * time.Minute
-	refreshPeriod = 24 * time.Hour
 )
 
 type OASRefresher interface {
@@ -129,11 +128,14 @@ func (j *OASRefreshJob) runOnce() {
 	)
 }
 
+// nextRunAt geeft het eerstvolgende moment na now waarop de klok hour:minute
+// aangeeft, in de tijdzone van now. Er wordt een kalenderdag opgeteld (geen
+// 24 uur), zodat het tijdstip ook rond de zomer-/wintertijdwissel klopt.
 func nextRunAt(now time.Time, hour, minute int) time.Time {
 	loc := now.Location()
 	candidate := time.Date(now.Year(), now.Month(), now.Day(), hour, minute, 0, 0, loc)
 	if !candidate.After(now) {
-		candidate = candidate.Add(refreshPeriod)
+		candidate = time.Date(now.Year(), now.Month(), now.Day()+1, hour, minute, 0, 0, loc)
 	}
 	return candidate
 }

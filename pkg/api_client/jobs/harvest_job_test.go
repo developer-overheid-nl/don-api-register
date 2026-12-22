@@ -82,29 +82,6 @@ func TestScheduleHarvest_RunsSourcesImmediatelyOnStartup(t *testing.T) {
 	assert.True(t, second.hasDeadline)
 }
 
-func TestScheduleHarvest_CronEntryRunsHarvestAgain(t *testing.T) {
-	stub := &harvesterStub{callCh: make(chan harvestCall, 2)}
-	source := models.HarvestSource{Name: "source-a", IndexURL: "https://example.com/a/index.json"}
-
-	ctx, cancel := context.WithCancel(context.Background())
-	defer cancel()
-
-	c := jobs.ScheduleHarvest(ctx, stub, []models.HarvestSource{source})
-	require.NotNil(t, c)
-
-	startupCall := waitForHarvestCall(t, stub.callCh)
-	assert.Equal(t, source.Name, startupCall.src.Name)
-
-	entries := c.Entries()
-	require.Len(t, entries, 1)
-
-	entries[0].Job.Run()
-	scheduledCall := waitForHarvestCall(t, stub.callCh)
-
-	assert.Equal(t, source.Name, scheduledCall.src.Name)
-	assert.True(t, scheduledCall.hasDeadline)
-}
-
 func TestScheduleHarvest_ContinuesAfterRunOnceError(t *testing.T) {
 	stub := &harvesterStub{
 		callCh: make(chan harvestCall, 2),

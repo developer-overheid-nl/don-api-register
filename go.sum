@@ -3,8 +3,10 @@ github.com/bahlo/generic-list-go v0.2.0/go.mod h1:2KvAjgMlE5NNynlg/5iLrrCCZ2+5xW
 github.com/buger/jsonparser v1.2.0 h1:4EFcvK1kD4jyj6YqNK6skK6w+y7FHHBR+XBCtxwu/6g=
 github.com/buger/jsonparser v1.2.0/go.mod h1:6RYKKt7H4d4+iWqouImQ9R2FZql3VbhNgx27UK13J/0=
 github.com/davecgh/go-spew v1.1.0/go.mod h1:J7Y8YcW2NihsgmVo/mv3lAwl/skON4iLHjSsI+c5H38=
-github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223124132-9dca2ca4843c h1:j447SrAI7lWud8uPDx8bz21dzVXTevjsRemLe02Kiq4=
-github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223124132-9dca2ca4843c/go.mod h1:rB1r3odIOdPm+nKBb3lBRu7M7rGEGFWofYdXs7FfkYs=
+github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223185750-f66525f34fca h1:yg1vcZZhOTxboiBOUUNGb8+nfxO8/+ov6ejg8HAya9k=
+github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223185750-f66525f34fca/go.mod h1:KfQ+UkZ8xCdojM+QY72a6USJcWCNqWRImUcC1LKSpzo=
+github.com/go-chi/chi/v5 v5.5.0 h1:xdKQ1dJmVJsmgahrXSKhUx8NyVPzpwdlyrrQFpMPJgg=
+github.com/go-chi/chi/v5 v5.5.0/go.mod h1:d1IG7GtKPSjPyBP365PH8sAGVHk3qfB/IhjFNRH1wWM=
 github.com/google/go-cmp v0.7.0 h1:wk8382ETsv4JYUZwIsn6YpYiWiBsYLSJiTsyBybVuN8=
 github.com/google/go-cmp v0.7.0/go.mod h1:pXiqmnSA92OHEEa9HXL2W4E7lf9JzCmGVUdgjX3N/iU=
 github.com/google/uuid v1.6.0 h1:NIvaJDMOsjHA8n1jAhLSgzrAzy1Hgr+hNrb57e+94F0=

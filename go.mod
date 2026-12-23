@@ -3,7 +3,7 @@ module github.com/developer-overheid-nl/don-api-register
 go 1.27.5
 
 require (
-	github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223124132-9dca2ca4843c
+	github.com/developer-overheid-nl/don-register-common/v2 v2.0.0-20261223185750-f66525f34fca
 	github.com/google/uuid v1.6.0
 	github.com/pb33f/go-yaml v0.2.0
 	github.com/pb33f/libopenapi v0.45.3
@@ -20,6 +20,7 @@ require (
 require (
 	github.com/bahlo/generic-list-go v0.2.0 // indirect
 	github.com/buger/jsonparser v1.2.0 // indirect
+	github.com/go-chi/chi/v5 v5.5.0 // indirect
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect

@@ -467,7 +467,10 @@ func runContractCase(t *testing.T, tc contractCase, oasURL string) contractRespo
 		require.NoError(t, json.Unmarshal(raw, &created))
 		createdID = created.ID
 	}
-	today := time.Now().Format(time.DateOnly)
+	now := time.Now()
+	today := now.Format(time.DateOnly)
+	// Een verdwenen OAS zet sunset en deprecated op gisteren.
+	yesterday := now.AddDate(0, 0, -1).Format(time.DateOnly)
 
 	normalize := func(s string) string {
 		if createdID != "" {
@@ -477,6 +480,7 @@ func runContractCase(t *testing.T, tc contractCase, oasURL string) contractRespo
 		s = strings.ReplaceAll(s, host, "<host>")
 		s = uuidRe.ReplaceAllString(s, "<uuid>")
 		s = timeRe.ReplaceAllString(s, "<time>")
+		s = strings.ReplaceAll(s, yesterday, "<yesterday>")
 		return strings.ReplaceAll(s, today, "<today>")
 	}
 

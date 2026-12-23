@@ -459,7 +459,7 @@
         "\u003ctime\u003e"
       ]
     },
-    "body": "{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.0.0\",\"sunset\":\"2026-12-21\",\"deprecated\":\"2026-12-21\"}}"
+    "body": "{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.0.0\",\"sunset\":\"<yesterday>\",\"deprecated\":\"<yesterday>\"}}"
   },
   "api bijwerken oasUrl geen OAS": {
     "status": 400,

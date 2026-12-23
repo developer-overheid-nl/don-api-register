@@ -8,17 +8,17 @@ import (
 	"io"
 	"net/http"
 	"net/url"
-	"os"
 	"path"
 	"strings"
 
 	httpclient "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/httpclient"
+	"github.com/developer-overheid-nl/don-register-common/v2/env"
 )
 
 const maxToolsResponseBytes int64 = 20 << 20
 
 func buildToolsURL(endpoint string) (*url.URL, error) {
-	base := strings.TrimSpace(os.Getenv("TOOLS_API_ENDPOINT"))
+	base := env.String("TOOLS_API_ENDPOINT", "")
 	if base == "" {
 		return nil, errors.New("missing TOOLS_API_ENDPOINT env var")
 	}
@@ -49,7 +49,7 @@ func doToolsJSONRequest(ctx context.Context, endpoint string, payload any, accep
 		accept = "application/json"
 	}
 	req.Header.Set("Accept", accept)
-	if token := strings.TrimSpace(os.Getenv("X_API_KEY")); token != "" {
+	if token := env.String("X_API_KEY", ""); token != "" {
 		req.Header.Set("X-api-key", token)
 	}
 

@@ -11,7 +11,7 @@ import (
 	"time"
 
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	commonlogging "github.com/developer-overheid-nl/don-register-common/logging"
+	commonlogging "github.com/developer-overheid-nl/don-register-common/v2/logging"
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
 )

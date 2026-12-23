@@ -1,283 +1,83 @@
 package api_client
 
 import (
-	"log/slog"
 	"net/http"
+	"strconv"
 
 	apispec "github.com/developer-overheid-nl/don-api-register/api"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/handler"
-	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
-	commonlogging "github.com/developer-overheid-nl/don-register-common/logging"
-	commonrouter "github.com/developer-overheid-nl/don-register-common/router"
-	"github.com/gin-gonic/gin"
-	"github.com/loopfz/gadgeto/tonic"
-	"github.com/wI2L/fizz"
-	"github.com/wI2L/fizz/openapi"
+	"github.com/developer-overheid-nl/don-register-common/v2/httpserver"
 )
 
-var (
-	apiVersionHeaderOption = fizz.Header(
-		"API-Version",
-		"De API-versie van de response",
-		"",
-	)
-
-	apiVersionResponseHeader = &openapi.ResponseHeader{
-		Name:        "API-Version",
-		Description: "De API-versie van de response",
-		Model:       "",
-	}
-
-	badRequestResponse = fizz.Response(
-		"400",
-		"Request validation failed",
-		problem.APIError{},
-		[]*openapi.ResponseHeader{apiVersionResponseHeader},
-		nil,
-	)
-
-	notFoundResponse = fizz.Response(
-		"404",
-		"Resource not found",
-		problem.APIError{},
-		[]*openapi.ResponseHeader{apiVersionResponseHeader},
-		nil,
-	)
-)
-
-func NewRouter(apiVersion string, controller *handler.APIsAPIController) *fizz.Fizz {
-	//gin.SetMode(gin.ReleaseMode)
-	g := commonrouter.NewEngine(apiVersion, commonrouter.CORSOptions{
-		AllowHeaders:  []string{"Origin", "Content-Length", "Content-Type", "Authorization", "API-Version"},
-		ExposeHeaders: []string{"API-Version"},
+// NewRouter bouwt de HTTP API op de gedeelde httpserver-router (net/http
+// met CORS, API-Version, logging, recovery en problem+json voor 404/405).
+// Paden, methodes, statuscodes en headers staan in api/openapi.json;
+// TestContract bewaakt het gedrag.
+func NewRouter(apiVersion string, controller *handler.APIsAPIController) *httpserver.Router {
+	rt := httpserver.New(apiVersion, httpserver.Options{
+		CORS: httpserver.CORSOptions{
+			AllowHeaders:  []string{"Origin", "Content-Length", "Content-Type", "Authorization", "API-Version"},
+			ExposeHeaders: []string{"API-Version"},
+		},
 	})
-	g.Use(commonlogging.NewGinMiddleware(slog.Default()))
-	f := fizz.NewFromEngine(g)
+	onError := httpserver.WithErrorWriter(writeError)
 
-	apiGroup := f.Group("/v1", "APIs", "Endpoints for listing and managing APIs.")
-	publicApis := apiGroup.Group("", "Public endpoints", "Public endpoints, accessible with an API key or client credentials token.")
-	privateApis := apiGroup.Group("", "Private endpoints", "Private endpoints of the API register, accessible with a client credentials token.")
-	publicApis.GET("/apis",
-		[]fizz.OperationOption{
-			fizz.ID("listApis"),
-			fizz.Summary("List APIs"),
-			fizz.Description("Returns a list of APIs included in the register. Supports filtering, searching, and sorting before pagination."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.ListApis, 200),
-	)
-	publicApis.GET("/apis/_search",
-		[]fizz.OperationOption{
-			fizz.ID("searchApis"),
-			fizz.Summary("Search APIs"),
-			fizz.Description("Deprecated. Use GET /apis with the q query parameter and filters instead."),
-			fizz.Deprecated(true),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.SearchApis, 200),
-	)
+	// APIs
+	rt.Handle(http.MethodGet, "/v1/apis",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindListApisParams), controller.ListApis, onError))
+	rt.Handle(http.MethodGet, "/v1/apis/_search",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindListApisSearchParams), controller.SearchApis, onError))
+	rt.Handle(http.MethodGet, "/v1/apis/filters",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiFiltersParams), controller.ListApiFilters, onError))
+	rt.Handle(http.MethodGet, "/v1/apis/{id}/feed.rss",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiParams), noBody(controller.GetApiFeed), onError))
 
-	publicApis.GET("/apis/filters",
-		[]fizz.OperationOption{
-			fizz.ID("listApiFilters"),
-			fizz.Summary("List API filters"),
-			fizz.Description("Returns all available API filter options with counts. Counts are calculated using the active filters and optional q search term from the request."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.ListApiFilters, 200),
-	)
+	retrieveJSON := httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiParams), controller.RetrieveApi, onError)
+	retrieveJSONLd := httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiParams), noBody(controller.RetrieveApiJsonLd), onError)
+	rt.HandleFunc(http.MethodGet, "/v1/apis/{id}", func(w http.ResponseWriter, r *http.Request) {
+		w.Header().Add("Vary", "Accept")
+		if handler.AcceptsJsonLd(r.Header.Get("Accept")) {
+			retrieveJSONLd(w, r)
+			return
+		}
+		retrieveJSON(w, r)
+	})
+	rt.Handle(http.MethodGet, "/v1/apis/{id}/postman",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiParams), noBody(controller.GetPostman), onError))
+	rt.Handle(http.MethodGet, "/v1/apis/{id}/oas/{version}",
+		httpserver.Endpoint(http.StatusOK, httpserver.FromRequest(bindApiOasParams), noBody(controller.GetOas), onError))
 
-	retrieveApiJson := tonic.Handler(controller.RetrieveApi, 200)
-	retrieveApiJsonLd := tonic.Handler(controller.RetrieveApiJsonLd, 200)
-	publicApis.GET("/apis/:id/feed.rss",
-		[]fizz.OperationOption{
-			fizz.ID("getApiFeed"),
-			fizz.Summary("Get API RSS feed"),
-			fizz.Description("Returns an RSS feed with content changes for a single API."),
-			apiVersionHeaderOption,
-			notFoundResponse,
-		},
-		tonic.Handler(controller.GetApiFeed, 200),
-	)
+	// Organisations
+	rt.Handle(http.MethodGet, "/v1/organisations",
+		httpserver.Endpoint(http.StatusOK, httpserver.NoParams, controller.ListOrganisations, onError))
+	rt.Handle(http.MethodPost, "/v1/organisations",
+		httpserver.Endpoint(http.StatusCreated, bindOrganisationInput, controller.CreateOrganisation, onError))
 
-	publicApis.GET("/apis/:id",
-		[]fizz.OperationOption{
-			fizz.ID("retrieveApi"),
-			fizz.Summary("Get API by id"),
-			fizz.Description("Returns a single API by id."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			notFoundResponse,
-		},
-		func(c *gin.Context) {
-			c.Writer.Header().Add("Vary", "Accept")
-			if handler.AcceptsJsonLd(c.GetHeader("Accept")) {
-				retrieveApiJsonLd(c)
-				return
-			}
-			retrieveApiJson(c)
-		},
-	)
+	rt.Handle(http.MethodGet, "/v1/lint-results",
+		httpserver.Endpoint(http.StatusOK, httpserver.NoParams, controller.ListLintResults, onError))
+	rt.Handle(http.MethodPost, "/v1/apis",
+		httpserver.Endpoint(http.StatusCreated, bindApiPost, controller.CreateApiFromOas, onError))
+	rt.Handle(http.MethodPut, "/v1/apis/{id}",
+		httpserver.Endpoint(http.StatusOK, bindUpdateApiInput, controller.UpdateApi, onError))
 
-	publicApis.GET("/apis/:id/postman",
-		[]fizz.OperationOption{
-			fizz.ID("getPostman"),
-			fizz.Summary("Download Postman collection"),
-			fizz.Description("Returns the generated Postman JSON."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			notFoundResponse,
-		},
-		tonic.Handler(controller.GetPostman, 200),
-	)
+	// OAS van deze API (api/openapi.json, design-first), ook voor HEAD.
+	rt.HandleFunc(http.MethodGet, "/v1/openapi.json", serveOpenAPISpec)
+	rt.AllowHead("/v1/openapi.json")
 
-	publicApis.GET("/apis/:id/oas/:version",
-		[]fizz.OperationOption{
-			fizz.ID("getOasVersion"),
-			fizz.Summary("Download OAS document"),
-			fizz.Description("Returns the OAS 3.0 or 3.1 specification in JSON or YAML."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-			notFoundResponse,
-		},
-		tonic.Handler(controller.GetOas, 200),
-	)
-
-	orgGroup := f.Group("/v1", "Organisations", "Endpoints for listing and managing organisations.")
-	publicOrganisations := orgGroup.Group("", "Public endpoints", "Public endpoints, accessible with an API key or client credentials token.")
-	privateOrganisations := orgGroup.Group("", "Private endpoints", "Private endpoints of the API register, accessible with a client credentials token.")
-	publicOrganisations.GET("/organisations",
-		[]fizz.OperationOption{
-			fizz.ID("listOrganisations"),
-			fizz.Summary("List organisations"),
-			fizz.Description("Returns a list of organisations included in the register."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"organisations:read"},
-			}),
-			apiVersionHeaderOption,
-		},
-		tonic.Handler(controller.ListOrganisations, 200),
-	)
-	privateOrganisations.POST("/organisations",
-		[]fizz.OperationOption{
-			fizz.ID("createOrganisation"),
-			fizz.Summary("Create organisation"),
-			fizz.Description("Create a new organisation."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"apiKey": []string{},
-			}),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"organisations:write"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.CreateOrganisation, 201),
-	)
-
-	privateApis.GET("/lint-results",
-		[]fizz.OperationOption{
-			fizz.ID("listLintResults"),
-			fizz.Summary("List lint results"),
-			fizz.Description("Returns all stored lint results for registered APIs."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:read"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.ListLintResults, 200),
-	)
-
-	privateApis.POST("/apis",
-		[]fizz.OperationOption{
-			fizz.ID("createApi"),
-			fizz.Summary("Register API"),
-			fizz.Description("Registers a new API in the register from its OpenAPI document."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:write"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-		},
-		tonic.Handler(controller.CreateApiFromOas, 201),
-	)
-
-	privateApis.PUT("/apis/:id",
-		[]fizz.OperationOption{
-			fizz.ID("updateApi"),
-			fizz.Summary("Update API"),
-			fizz.Description("Updates an existing API by id."),
-			fizz.WithOptionalSecurity(),
-			fizz.Security(&openapi.SecurityRequirement{
-				"clientCredentials": {"apis:write"},
-			}),
-			apiVersionHeaderOption,
-			badRequestResponse,
-			notFoundResponse,
-		},
-		tonic.Handler(controller.UpdateApi, 200),
-	)
-
-	// 6) OpenAPI documentatie
-	g.GET("/v1/openapi.json", serveOpenAPISpec)
-	g.HEAD("/v1/openapi.json", serveOpenAPISpec)
-
-	return f
+	return rt
 }
 
-func APIVersionMiddleware(version string) gin.HandlerFunc {
-	return commonrouter.APIVersionMiddleware(version)
+// noBody maakt een Handler van een handler die zijn response zelf schrijft.
+func noBody[P any](fn func(http.ResponseWriter, *http.Request, *P) error) httpserver.Handler[P, struct{}] {
+	return func(w http.ResponseWriter, r *http.Request, p *P) (struct{}, error) {
+		return struct{}{}, fn(w, r, p)
+	}
 }
 
-func serveOpenAPISpec(c *gin.Context) {
+func serveOpenAPISpec(w http.ResponseWriter, _ *http.Request) {
 	data := apispec.OpenAPIJSON()
-	c.Data(http.StatusOK, "application/json; charset=utf-8", data)
+	w.Header().Set("Content-Type", httpserver.ContentTypeJSON)
+	w.Header().Set("Content-Length", strconv.Itoa(len(data)))
+	w.WriteHeader(http.StatusOK)
+	_, _ = w.Write(data)
 }

@@ -1,0 +1,4223 @@
+{
+  "DELETE api": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "DELETE apis": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "HEAD apis": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "OPTIONS zonder origin": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "OPTIONS zonder origin onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "PATCH api": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "PATCH onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "POST apis slash": {
+    "status": 307,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/apis"
+      ]
+    },
+    "body": ""
+  },
+  "POST feed": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST filters": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "POST lint-results": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "PUT _search": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"_search\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "PUT filters": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"filters\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "PUT organisaties": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "api": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"},\"auth\":[\"api_key\"],\"docsUrl\":\"https://voorbeelden.example.com/apis/alpha/docs\",\"servers\":[{\"url\":\"https://api.example.com/alpha/v1\",\"description\":\"Productie\"}],\"lintResults\":[{\"ID\":\"lint-alpha\",\"ApiID\":\"api-alpha\",\"successes\":false,\"failures\":1,\"warnings\":1,\"CreatedAt\":\"\u003ctime\u003e\",\"messages\":[{\"id\":\"lint-msg-1\",\"lintResultId\":\"lint-alpha\",\"line\":12,\"column\":4,\"severity\":\"error\",\"code\":\"nlgov:missing-version-header\",\"rulesetVersion\":\"2026.04\",\"infos\":[{\"id\":\"lint-info-1\",\"lintMessageId\":\"lint-msg-1\",\"message\":\"Return the full version number\",\"path\":\"$.paths./ping.get.responses.200\"}],\"CreatedAt\":\"\u003ctime\u003e\"}]}]}"
+  },
+  "api accept xml": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"},\"auth\":[\"api_key\"],\"docsUrl\":\"https://voorbeelden.example.com/apis/alpha/docs\",\"servers\":[{\"url\":\"https://api.example.com/alpha/v1\",\"description\":\"Productie\"}],\"lintResults\":[{\"ID\":\"lint-alpha\",\"ApiID\":\"api-alpha\",\"successes\":false,\"failures\":1,\"warnings\":1,\"CreatedAt\":\"\u003ctime\u003e\",\"messages\":[{\"id\":\"lint-msg-1\",\"lintResultId\":\"lint-alpha\",\"line\":12,\"column\":4,\"severity\":\"error\",\"code\":\"nlgov:missing-version-header\",\"rulesetVersion\":\"2026.04\",\"infos\":[{\"id\":\"lint-info-1\",\"lintMessageId\":\"lint-msg-1\",\"message\":\"Return the full version number\",\"path\":\"$.paths./ping.get.responses.200\"}],\"CreatedAt\":\"\u003ctime\u003e\"}]}]}"
+  },
+  "api bijwerken andere organisatie": {
+    "status": 403,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Forbidden\",\"status\":403,\"detail\":\"organisationUri komt niet overeen met eigenaar van deze API\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"forbidden\",\"detail\":\"organisationUri komt niet overeen met eigenaar van deze API\"}]}"
+  },
+  "api bijwerken id in body genegeerd": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"1.10.0\",\"sunset\":\"2099-02-02\"}}"
+  },
+  "api bijwerken leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateApiInput.OasUrl' Error:Field validation for 'OasUrl' failed on the 'required_without_all' tag\\nKey: 'UpdateApiInput.OasBody' Error:Field validation for 'OasBody' failed on the 'required_without_all' tag\\nKey: 'UpdateApiInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "api bijwerken lege body": {
+    "status": 403,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Forbidden\",\"status\":403,\"detail\":\"organisationUri komt niet overeen met eigenaar van deze API\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"forbidden\",\"detail\":\"organisationUri komt niet overeen met eigenaar van deze API\"}]}"
+  },
+  "api bijwerken lifecycle": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"1.10.0\",\"sunset\":\"2099-02-02\",\"deprecated\":\"2098-02-02\"}}"
+  },
+  "api bijwerken met oasBody": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api bijwerken met oasUrl": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-alpha\",\"oasUrl\":\"http://\u003coas-host\u003e/spec.json\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api bijwerken oas verdwenen": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.0.0\",\"sunset\":\"<yesterday>\",\"deprecated\":\"<yesterday>\"}}"
+  },
+  "api bijwerken oasUrl geen OAS": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\"}]}"
+  },
+  "api bijwerken onbekend met oas": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"'http://\u003coas-host\u003e/spec.json' moet als nieuwe API geregistreerd worden via POST en de oude API als deprecated worden gemarkeerd\",\"errors\":[{\"in\":\"body\",\"location\":\"oasUrl\",\"code\":\"oasUrl\",\"detail\":\"Deze URI is nieuw of significant gewijzigd\"}]}"
+  },
+  "api bijwerken onbekend zonder oas": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "api bijwerken ongeldige datum": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"sunset moet in formaat YYYY-MM-DD zijn\",\"errors\":[{\"in\":\"body\",\"location\":\"sunset\",\"code\":\"sunset\",\"detail\":\"Moet een geldige datum zijn (YYYY-MM-DD)\"}]}"
+  },
+  "api bijwerken ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "api bijwerken sunset wissen": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"deprecated\",\"version\":\"2.0.0\",\"deprecated\":\"2020-01-01\"}}"
+  },
+  "api bijwerken zonder organisatie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateApiInput.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "api bijwerken zonder wijziging": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'UpdateApiInput.OasUrl' Error:Field validation for 'OasUrl' failed on the 'required_without_all' tag\\nKey: 'UpdateApiInput.OasBody' Error:Field validation for 'OasBody' failed on the 'required_without_all' tag\"}]}"
+  },
+  "api deprecated": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"},\"auth\":[\"oauth2\"]}"
+  },
+  "api id met spatie": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"a b\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "api json-ld": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/ld+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"@context\":{\"dcat\":\"http://www.w3.org/ns/dcat#\",\"dct\":\"http://purl.org/dc/terms/\",\"vcard\":\"http://www.w3.org/2006/vcard/ns#\",\"dcat:endpointDescription\":{\"@type\":\"@id\"},\"vcard:hasEmail\":{\"@type\":\"@id\"},\"vcard:hasURL\":{\"@type\":\"@id\"},\"dct:publisher\":{\"@type\":\"@id\"}},\"@type\":\"dcat:DataService\",\"dct:conformsTo\":[\"https://spec.openapis.org/oas/v3.1.0.html\"],\"dct:identifier\":\"api-alpha\",\"dct:title\":\"Alpha API\",\"dct:description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"dcat:endpointDescription\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"dcat:contactPoint\":{\"vcard:fn\":\"Team Alpha\",\"vcard:hasEmail\":\"mailto:alpha@example.com\",\"vcard:hasURL\":\"https://example.com/alpha\"},\"dct:publisher\":\"https://voorbeelden.example.com/organisaties/a\"}"
+  },
+  "api json-ld met parameters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/ld+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"@context\":{\"dcat\":\"http://www.w3.org/ns/dcat#\",\"dct\":\"http://purl.org/dc/terms/\",\"vcard\":\"http://www.w3.org/2006/vcard/ns#\",\"dcat:endpointDescription\":{\"@type\":\"@id\"},\"vcard:hasEmail\":{\"@type\":\"@id\"},\"vcard:hasURL\":{\"@type\":\"@id\"},\"dct:publisher\":{\"@type\":\"@id\"}},\"@type\":\"dcat:DataService\",\"dct:conformsTo\":[\"https://spec.openapis.org/oas/v3.1.0.html\"],\"dct:identifier\":\"api-alpha\",\"dct:title\":\"Alpha API\",\"dct:description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"dcat:endpointDescription\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"dcat:contactPoint\":{\"vcard:fn\":\"Team Alpha\",\"vcard:hasEmail\":\"mailto:alpha@example.com\",\"vcard:hasURL\":\"https://example.com/alpha\"},\"dct:publisher\":\"https://voorbeelden.example.com/organisaties/a\"}"
+  },
+  "api json-ld onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "api onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "api registreren contact uit body": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Zonder contact\",\"summary\":null,\"contact\":{\"name\":\"Body\",\"url\":\"https://example.com/body\",\"email\":\"body@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"kan API niet opslaan: api bestaat al\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"kan API niet opslaan: api bestaat al\"}]}"
+  },
+  "api registreren grote body": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'ApiPost.OasUrl' Error:Field validation for 'OasUrl' failed on the 'required_without' tag\\nKey: 'ApiPost.OasBody' Error:Field validation for 'OasBody' failed on the 'required_without' tag\\nKey: 'ApiPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "api registreren lege body": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"OAS input ontbreekt\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"OAS input ontbreekt\"}]}"
+  },
+  "api registreren met eigen id": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren met oasBody": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren met oasUrl": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"http://\u003coas-host\u003e/spec.json\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren met yaml oasBody": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"YAML API\",\"summary\":null,\"contact\":{\"name\":\"Team YAML\",\"url\":\"https://example.com/yaml\",\"email\":\"yaml@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"2.0.0\"}}"
+  },
+  "api registreren nieuwe TOOI-organisatie": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"http://\u003coas-host\u003e/spec.json\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://identifier.overheid.nl/tooi/id/oorg/oorg10103\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren oasBody geen OAS": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\"}]}"
+  },
+  "api registreren oasUrl 404": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"OAS bundling failed: missing TOOLS_API_ENDPOINT env var; source document fetch failed: kan OAS niet ophalen: status 404: 404 page not found\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"OAS bundling failed: missing TOOLS_API_ENDPOINT env var; source document fetch failed: kan OAS niet ophalen: status 404: 404 page not found\"}]}"
+  },
+  "api registreren oasUrl geen OAS": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"invalid OAS (parse): failed to decode YAML to JSON: yaml: construct errors: line 1: cannot construct !!str `dit is ...` into map[string]interface {}\"}]}"
+  },
+  "api registreren oasUrl geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'ApiPost.OasUrl' Error:Field validation for 'OasUrl' failed on the 'url' tag\"}]}"
+  },
+  "api registreren onbekende organisatie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"fout bij ophalen organisatie: ongeldig argument, geef een volledige URI of (type, id)\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"fout bij ophalen organisatie: ongeldig argument, geef een volledige URI of (type, id)\"}]}"
+  },
+  "api registreren ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "api registreren organisationUri geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'ApiPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'url' tag\"}]}"
+  },
+  "api registreren verkeerd json-type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field ApiPost.oasUrl of type string\"}]}"
+  },
+  "api registreren zonder contact": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Validatie mislukt: ontbrekende of ongeldige eigenschappen\",\"errors\":[{\"in\":\"body\",\"location\":\"contact.name\",\"code\":\"contact.name\",\"detail\":\"contact.name is verplicht\"},{\"in\":\"body\",\"location\":\"contact.email\",\"code\":\"contact.email\",\"detail\":\"contact.email is verplicht\"},{\"in\":\"body\",\"location\":\"contact.url\",\"code\":\"contact.url\",\"detail\":\"contact.url is verplicht\"}]}"
+  },
+  "api registreren zonder content-type": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"id\":\"\u003ccreatedID\u003e\",\"oasUrl\":\"\",\"title\":\"Nieuwe API\",\"summary\":\"Beschrijving van de nieuwe API\",\"description\":\"Beschrijving van de nieuwe API\",\"contact\":{\"name\":\"Team Nieuw\",\"url\":\"https://example.com/nieuw\",\"email\":\"nieuw@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/\u003ccreatedID\u003e\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}"
+  },
+  "api registreren zonder oas": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'ApiPost.OasUrl' Error:Field validation for 'OasUrl' failed on the 'required_without' tag\\nKey: 'ApiPost.OasBody' Error:Field validation for 'OasBody' failed on the 'required_without' tag\"}]}"
+  },
+  "api registreren zonder organisatie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'ApiPost.OrganisationUri' Error:Field validation for 'OrganisationUri' failed on the 'required' tag\"}]}"
+  },
+  "api retired": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}}"
+  },
+  "api slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/apis/api-alpha"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/apis/api-alpha\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "apis X-Forwarded headers": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=3\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "apis adrScore filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?adrScore=90\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?adrScore=90\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?adrScore=90\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis auth filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?auth=oauth2\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?auth=oauth2\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?auth=oauth2\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "apis gecombineerde filters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?auth=api_key\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026page=1\u0026perPage=10\u0026q=api\u0026status=active\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?auth=api_key\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026page=1\u0026perPage=10\u0026q=api\u0026status=active\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?auth=api_key\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026page=1\u0026perPage=10\u0026q=api\u0026status=active\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis ids filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?ids=api-alpha%2Capi-charlie\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?ids=api-alpha%2Capi-charlie\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?ids=api-alpha%2Capi-charlie\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "apis ids leeg": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?ids=\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?ids=\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?ids=\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis lege database": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis lege page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis lijst": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis met Authorization": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis met X-Api-Key": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis oasVersion filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?oasVersion=3.1.0\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?oasVersion=3.1.0\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?oasVersion=3.1.0\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis onbekende parameter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?foo=bar\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?foo=bar\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?foo=bar\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis organisatie filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "apis organisatie herhaald": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fa\u0026organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis organisatie onbekend": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis page 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis page buiten bereik": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "apis page dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error on field 'Page' of type 'ListApisParams': multiple values not supported\"}]}"
+  },
+  "apis page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "apis page negatief": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis pagina 2": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=3\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "apis pagina voorbij einde": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "99"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=98\u0026perPage=1\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/apis?page=99\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis paginering": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis perPage 0 is default": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis perPage geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"expected 'perPage' to be of type int\"}]}"
+  },
+  "apis perPage groot": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1000\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1000\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1000\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1000"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis perPage negatief": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis publieke host": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://api.developer.overheid.nl/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://api.developer.overheid.nl/v1/apis?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://api.developer.overheid.nl/v1/apis?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://api.developer.overheid.nl/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis q dubbel": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error on field 'Query' of type 'ListApisParams': multiple values not supported\"}]}"
+  },
+  "apis slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/apis"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/apis\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "apis slash met query": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/apis?q=alpha"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/apis?q=alpha\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "apis sortBy adrScore": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=adrScore\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=adrScore\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=adrScore\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis sortBy ongeldig": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"sortBy \\\"createdAt\\\" is ongeldig; toegestane waarden zijn title, adrScore en version\",\"errors\":[{\"in\":\"query\",\"location\":\"sortBy\",\"code\":\"sortBy\",\"detail\":\"sortBy \\\"createdAt\\\" is ongeldig; toegestane waarden zijn title, adrScore en version\"}]}"
+  },
+  "apis sortBy title desc": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=title\u0026sortOrder=desc\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=title\u0026sortOrder=desc\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026sortBy=title\u0026sortOrder=desc\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis sortBy version desc": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=2\u0026sortBy=version\u0026sortOrder=desc\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=2\u0026sortBy=version\u0026sortOrder=desc\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=2\u0026sortBy=version\u0026sortOrder=desc\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=2\u0026sortBy=version\u0026sortOrder=desc\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "2"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "2"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis sortOrder ongeldig": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"sortOrder \\\"sideways\\\" is ongeldig; toegestane waarden zijn asc en desc\",\"errors\":[{\"in\":\"query\",\"location\":\"sortOrder\",\"code\":\"sortOrder\",\"detail\":\"sortOrder \\\"sideways\\\" is ongeldig; toegestane waarden zijn asc en desc\"}]}"
+  },
+  "apis status deprecated": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis status onbekend": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis status retired en active": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026status=retired\u0026status=active\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026status=retired\u0026status=active\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026status=retired\u0026status=active\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "3"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}},{\"id\":\"api-charlie\",\"oasUrl\":\"https://voorbeelden.example.com/apis/charlie/openapi.json\",\"title\":\"Charlie API\",\"summary\":null,\"contact\":{\"name\":\"Team Charlie\",\"url\":\"https://example.com/charlie\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-charlie\"}},\"lifecycle\":{\"status\":\"retired\",\"version\":\"1.9.0\",\"sunset\":\"2020-06-01\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis version filter": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "apis version is alias van oasVersion": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026version=3.0.3\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026version=3.0.3\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026version=3.0.3\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "2"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}},{\"id\":\"api-weg\",\"oasUrl\":\"http://\u003coas-host\u003e/weg.json\",\"title\":\"Verdwenen API\",\"summary\":null,\"contact\":{\"name\":\"Team Weg\",\"email\":\"weg@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":null,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-weg\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.0.0\"}}]"
+  },
+  "apis zoekterm": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "apis zoekterm zonder resultaat": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "cors 400": {
+    "status": 400,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "cors 404": {
+    "status": 404,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "cors 405": {
+    "status": 405,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "cors GET": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis?page=1\u0026perPage=1\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis?page=2\u0026perPage=1\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis?page=4\u0026perPage=1\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "cors POST": {
+    "status": 201,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://voorbeelden.example.com/organisaties/nieuw\",\"label\":\"Nieuwe organisatie\"}"
+  },
+  "cors openapi.json": {
+    "status": 200,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:09151496a716ea940ad751ecb312650158fc7f833a64c18ab7a507e588def17d"
+  },
+  "cors preflight alleen origin": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight api": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, PUT"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight apis": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight onbekend pad": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "cors preflight onbekende header": {
+    "status": 204,
+    "headers": {
+      "Access-Control-Allow-Headers": [
+        "Origin,Content-Length,Content-Type,Authorization,Api-Version"
+      ],
+      "Access-Control-Allow-Methods": [
+        "GET,POST,PUT,PATCH,DELETE,HEAD,OPTIONS"
+      ],
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Max-Age": [
+        "43200"
+      ],
+      "Allow": [
+        "GET, POST"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "database weg": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"sql: database is closed\"}]}"
+  },
+  "database weg POST api": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"kan organisatie niet ophalen: sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"kan organisatie niet ophalen: sql: database is closed\"}]}"
+  },
+  "database weg POST organisatie": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"sql: database is closed\"}]}"
+  },
+  "database weg api": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"sql: database is closed\"}]}"
+  },
+  "database weg filters": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"sql: database is closed\"}]}"
+  },
+  "database weg openapi.json": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:09151496a716ea940ad751ecb312650158fc7f833a64c18ab7a507e588def17d"
+  },
+  "database weg organisaties": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Internal Server Error\",\"status\":500,\"detail\":\"sql: database is closed\",\"errors\":[{\"in\":\"\",\"location\":\"\",\"code\":\"internal_error\",\"detail\":\"sql: database is closed\"}]}"
+  },
+  "dubbele slash": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "feed": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/rss+xml; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "\u003c?xml version=\"1.0\" encoding=\"UTF-8\"?\u003e\n\u003crss version=\"2.0\"\u003e\n  \u003cchannel\u003e\n    \u003ctitle\u003eWijzigingen voor Alpha API\u003c/title\u003e\n    \u003clink\u003ehttps://apis.developer.overheid.nl/apis/api-alpha\u003c/link\u003e\n    \u003cdescription\u003eRSS feed met inhoudelijke wijzigingen voor Alpha API.\u003c/description\u003e\n    \u003clanguage\u003enl\u003c/language\u003e\n    \u003clastBuildDate\u003eWed, 06 May 2026 13:00:00 +0000\u003c/lastBuildDate\u003e\n    \u003citem\u003e\n      \u003ctitle\u003eADR-score gewijzigd\u003c/title\u003e\n      \u003clink\u003ehttps://apis.developer.overheid.nl/apis/api-alpha\u003c/link\u003e\n      \u003cguid isPermaLink=\"false\"\u003efeed-2\u003c/guid\u003e\n      \u003cdescription\u003eDe ADR-score is gewijzigd van 80 naar 90.\u003c/description\u003e\n      \u003cpubDate\u003eWed, 06 May 2026 13:00:00 +0000\u003c/pubDate\u003e\n    \u003c/item\u003e\n    \u003citem\u003e\n      \u003ctitle\u003eOpenAPI-specificatie gewijzigd\u003c/title\u003e\n      \u003clink\u003ehttps://apis.developer.overheid.nl/apis/api-alpha\u003c/link\u003e\n      \u003cguid isPermaLink=\"false\"\u003efeed-1\u003c/guid\u003e\n      \u003cdescription\u003eDe inhoud van de OpenAPI-specificatie is gewijzigd.\u003c/description\u003e\n      \u003cpubDate\u003eWed, 06 May 2026 12:00:00 +0000\u003c/pubDate\u003e\n    \u003c/item\u003e\n  \u003c/channel\u003e\n\u003c/rss\u003e"
+  },
+  "feed onbekend": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Api not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"Api not found\"}]}"
+  },
+  "feed zonder events": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/rss+xml; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "\u003c?xml version=\"1.0\" encoding=\"UTF-8\"?\u003e\n\u003crss version=\"2.0\"\u003e\n  \u003cchannel\u003e\n    \u003ctitle\u003eWijzigingen voor Bravo API\u003c/title\u003e\n    \u003clink\u003ehttps://apis.developer.overheid.nl/apis/api-bravo\u003c/link\u003e\n    \u003cdescription\u003eRSS feed met inhoudelijke wijzigingen voor Bravo API.\u003c/description\u003e\n    \u003clanguage\u003enl\u003c/language\u003e\n  \u003c/channel\u003e\n\u003c/rss\u003e"
+  },
+  "filters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"active\",\"label\":\"Actief\",\"description\":\"De API is actief beschikbaar.\",\"count\":2,\"selected\":false},{\"value\":\"retired\",\"label\":\"Retired\",\"description\":\"De API is uitgefaseerd.\",\"count\":1,\"selected\":false},{\"value\":\"sunset\",\"label\":\"Sunset\",\"description\":\"De API heeft een toekomstige uitfaseringsdatum.\",\"count\":1,\"selected\":false}]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"3.0.0\",\"label\":\"3.0.0\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"3.0.3\",\"label\":\"3.0.3\",\"description\":null,\"count\":2,\"selected\":false},{\"value\":\"3.1.0\",\"label\":\"3.1.0\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"60\",\"label\":\"60\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"90\",\"label\":\"90\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Niet bekend\",\"description\":\"Er is nog geen ADR score opgeslagen.\",\"count\":2,\"selected\":false}]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"api_key\",\"label\":\"API key\",\"description\":\"De API gebruikt een API key.\",\"count\":1,\"selected\":false},{\"value\":\"none\",\"label\":\"Geen beveiliging\",\"description\":\"Er is geen security-definitie in de OAS gevonden.\",\"count\":2,\"selected\":false},{\"value\":\"oauth2\",\"label\":\"OAuth 2.0\",\"description\":\"De API gebruikt OAuth 2.0.\",\"count\":1,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[{\"value\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"description\":null,\"count\":3,\"selected\":false},{\"value\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"description\":null,\"count\":1,\"selected\":false}],\"showTop\":10}]"
+  },
+  "filters lege database": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[],\"showTop\":10}]"
+  },
+  "filters met ids": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"active\",\"label\":\"Actief\",\"description\":\"De API is actief beschikbaar.\",\"count\":1,\"selected\":false}]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"3.1.0\",\"label\":\"3.1.0\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"90\",\"label\":\"90\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"api_key\",\"label\":\"API key\",\"description\":\"De API gebruikt een API key.\",\"count\":1,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[{\"value\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"description\":null,\"count\":1,\"selected\":false}],\"showTop\":10}]"
+  },
+  "filters met selectie": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"sunset\",\"label\":\"Sunset\",\"description\":\"De API heeft een toekomstige uitfaseringsdatum.\",\"count\":1,\"selected\":false},{\"value\":\"deprecated\",\"label\":\"Deprecated\",\"description\":\"De API is verouderd, maar nog beschikbaar.\",\"count\":0,\"selected\":true}]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"oauth2\",\"label\":\"OAuth 2.0\",\"description\":\"De API gebruikt OAuth 2.0.\",\"count\":0,\"selected\":true}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[{\"value\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"https://voorbeelden.example.com/organisaties/b\",\"description\":null,\"count\":0,\"selected\":true}],\"showTop\":10}]"
+  },
+  "filters met zoekterm": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"active\",\"label\":\"Actief\",\"description\":\"De API is actief beschikbaar.\",\"count\":1,\"selected\":false}]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"3.1.0\",\"label\":\"3.1.0\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"90\",\"label\":\"90\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"api_key\",\"label\":\"API key\",\"description\":\"De API gebruikt een API key.\",\"count\":1,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[{\"value\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"description\":null,\"count\":1,\"selected\":false}],\"showTop\":10}]"
+  },
+  "filters negeert page": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"key\":\"status\",\"label\":\"Lifecycle status\",\"description\":\"De lifecycle status van de API.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"active\",\"label\":\"Actief\",\"description\":\"De API is actief beschikbaar.\",\"count\":2,\"selected\":false},{\"value\":\"retired\",\"label\":\"Retired\",\"description\":\"De API is uitgefaseerd.\",\"count\":1,\"selected\":false},{\"value\":\"sunset\",\"label\":\"Sunset\",\"description\":\"De API heeft een toekomstige uitfaseringsdatum.\",\"count\":1,\"selected\":false}]},{\"key\":\"oasVersion\",\"label\":\"OAS versie\",\"description\":\"De OpenAPI-versie van het document.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"3.0.0\",\"label\":\"3.0.0\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"3.0.3\",\"label\":\"3.0.3\",\"description\":null,\"count\":2,\"selected\":false},{\"value\":\"3.1.0\",\"label\":\"3.1.0\",\"description\":null,\"count\":1,\"selected\":false}]},{\"key\":\"adrScore\",\"label\":\"ADR score\",\"description\":\"De opgeslagen API Design Rules score.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"60\",\"label\":\"60\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"90\",\"label\":\"90\",\"description\":null,\"count\":1,\"selected\":false},{\"value\":\"unknown\",\"label\":\"Niet bekend\",\"description\":\"Er is nog geen ADR score opgeslagen.\",\"count\":2,\"selected\":false}]},{\"key\":\"auth\",\"label\":\"Beveiliging\",\"description\":\"De authenticatievorm die uit de OAS security-definitie is afgeleid.\",\"type\":\"multi-select\",\"options\":[{\"value\":\"api_key\",\"label\":\"API key\",\"description\":\"De API gebruikt een API key.\",\"count\":1,\"selected\":false},{\"value\":\"none\",\"label\":\"Geen beveiliging\",\"description\":\"Er is geen security-definitie in de OAS gevonden.\",\"count\":2,\"selected\":false},{\"value\":\"oauth2\",\"label\":\"OAuth 2.0\",\"description\":\"De API gebruikt OAuth 2.0.\",\"count\":1,\"selected\":false}]},{\"key\":\"organisation\",\"label\":\"Organisatie\",\"description\":\"De organisatie die eigenaar is van de API.\",\"type\":\"search-multi-select\",\"options\":[{\"value\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"description\":null,\"count\":3,\"selected\":false},{\"value\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"description\":null,\"count\":1,\"selected\":false}],\"showTop\":10}]"
+  },
+  "filters slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/apis/filters"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/apis/filters\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "health": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "hoofdletters": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "lint-results": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"ID\":\"lint-alpha\",\"ApiID\":\"api-alpha\",\"successes\":false,\"failures\":1,\"warnings\":1,\"CreatedAt\":\"\u003ctime\u003e\",\"messages\":[{\"id\":\"lint-msg-1\",\"lintResultId\":\"lint-alpha\",\"line\":12,\"column\":4,\"severity\":\"error\",\"code\":\"nlgov:missing-version-header\",\"rulesetVersion\":\"2026.04\",\"infos\":[{\"id\":\"lint-info-1\",\"lintMessageId\":\"lint-msg-1\",\"message\":\"Return the full version number\",\"path\":\"$.paths./ping.get.responses.200\"}],\"CreatedAt\":\"\u003ctime\u003e\"}]}]"
+  },
+  "lint-results lege database": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[]"
+  },
+  "lint-results met query": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "[{\"ID\":\"lint-alpha\",\"ApiID\":\"api-alpha\",\"successes\":false,\"failures\":1,\"warnings\":1,\"CreatedAt\":\"\u003ctime\u003e\",\"messages\":[{\"id\":\"lint-msg-1\",\"lintResultId\":\"lint-alpha\",\"line\":12,\"column\":4,\"severity\":\"error\",\"code\":\"nlgov:missing-version-header\",\"rulesetVersion\":\"2026.04\",\"infos\":[{\"id\":\"lint-info-1\",\"lintMessageId\":\"lint-msg-1\",\"message\":\"Return the full version number\",\"path\":\"$.paths./ping.get.responses.200\"}],\"CreatedAt\":\"\u003ctime\u003e\"}]}]"
+  },
+  "oas 3.0 json niet opgeslagen": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"OAS artifact not found\",\"errors\":[{\"in\":\"path\",\"location\":\"api-alpha\",\"code\":\"not_found\",\"detail\":\"OAS artifact not found\"}]}"
+  },
+  "oas 3.0 yaml": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"oas-3.0-converted.yaml\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/yaml"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Oas-Source": [
+        "converted"
+      ],
+      "Oas-Version": [
+        "3.0"
+      ]
+    },
+    "body": "openapi: 3.0.3\n"
+  },
+  "oas 3.0 yml": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"oas-3.0-converted.yaml\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/yaml"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Oas-Source": [
+        "converted"
+      ],
+      "Oas-Version": [
+        "3.0"
+      ]
+    },
+    "body": "openapi: 3.0.3\n"
+  },
+  "oas 3.1 json": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"oas-3.1-original.json\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Oas-Source": [
+        "original"
+      ],
+      "Oas-Version": [
+        "3.1"
+      ]
+    },
+    "body": "{\"openapi\":\"3.1.0\"}"
+  },
+  "oas 3.1 yaml niet opgeslagen": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"OAS artifact not found\",\"errors\":[{\"in\":\"path\",\"location\":\"api-alpha\",\"code\":\"not_found\",\"detail\":\"OAS artifact not found\"}]}"
+  },
+  "oas alleen major": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\"}]}"
+  },
+  "oas hoofdletters": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"oas-3.1-original.json\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Oas-Source": [
+        "original"
+      ],
+      "Oas-Version": [
+        "3.1"
+      ]
+    },
+    "body": "{\"openapi\":\"3.1.0\"}"
+  },
+  "oas lege versie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"versie mag niet leeg zijn\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"versie mag niet leeg zijn\"}]}"
+  },
+  "oas onbekende api": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"OAS artifact not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"OAS artifact not found\"}]}"
+  },
+  "oas onbekende extensie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"verwacht pad-formaat {version}.{ext} met json of yaml\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"verwacht pad-formaat {version}.{ext} met json of yaml\"}]}"
+  },
+  "oas patchversie": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"oas-3.1-original.json\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Oas-Source": [
+        "original"
+      ],
+      "Oas-Version": [
+        "3.1"
+      ]
+    },
+    "body": "{\"openapi\":\"3.1.0\"}"
+  },
+  "oas versie 2.0": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\"}]}"
+  },
+  "oas versie 3.2": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"ondersteunde versies zijn 3.0 en 3.1\"}]}"
+  },
+  "oas zonder extensie": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"verwacht pad-formaat {version}.{ext} met json of yaml\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"bad_request\",\"detail\":\"verwacht pad-formaat {version}.{ext} met json of yaml\"}]}"
+  },
+  "oas zonder versie": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "onbekend pad": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "openapi.json": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "sha256:09151496a716ea940ad751ecb312650158fc7f833a64c18ab7a507e588def17d"
+  },
+  "openapi.json HEAD": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "openapi.json POST": {
+    "status": 405,
+    "headers": {
+      "Allow": [
+        "GET, HEAD"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Method not allowed\",\"status\":405,\"detail\":\"Method not allowed\"}"
+  },
+  "openapi.json slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/openapi.json"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/openapi.json\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "organisatie TOOI onbekend met label": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/gemeente/gm9999\",\"label\":\"Terugval\"}"
+  },
+  "organisatie TOOI onbekend zonder label": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"label is verplicht wanneer TOOI geen label levert\",\"errors\":[{\"in\":\"body\",\"location\":\"label\",\"code\":\"label\",\"detail\":\"Vul label in wanneer TOOI geen label oplevert\"}]}"
+  },
+  "organisatie TOOI-label wint": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"}"
+  },
+  "organisatie aanmaken": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://voorbeelden.example.com/organisaties/nieuw\",\"label\":\"Nieuwe organisatie\"}"
+  },
+  "organisatie aanmaken via TOOI": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://identifier.overheid.nl/tooi/id/oorg/oorg10103\",\"label\":\"Geonovum\"}"
+  },
+  "organisatie dubbel": {
+    "status": 409,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Organisation already exists\",\"status\":409,\"detail\":\"organisation already exists\",\"errors\":[{\"in\":\"body\",\"location\":\"#/uri\",\"code\":\"conflict\",\"detail\":\"organisation already exists\"}]}"
+  },
+  "organisatie geen url": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"foutieve uri: parse \\\"geen-url\\\": invalid URI for request\",\"errors\":[{\"in\":\"body\",\"location\":\"uri\",\"code\":\"uri\",\"detail\":\"Moet een geldige URL zijn\"}]}"
+  },
+  "organisatie json array": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal array into Go value of type models.OrganisationInput\"}]}"
+  },
+  "organisatie leeg object": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: Key: 'OrganisationInput.Uri' Error:Field validation for 'Uri' failed on the 'required' tag\"}]}"
+  },
+  "organisatie lege body": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"foutieve uri: parse \\\"\\\": empty url\",\"errors\":[{\"in\":\"body\",\"location\":\"uri\",\"code\":\"uri\",\"detail\":\"Moet een geldige URL zijn\"}]}"
+  },
+  "organisatie onbekende velden": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://voorbeelden.example.com/organisaties/nieuw\",\"label\":\"Nieuwe organisatie\"}"
+  },
+  "organisatie ongeldige json": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: unexpected EOF\"}]}"
+  },
+  "organisatie verkeerd json-type": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"binding error: error parsing request body: json: cannot unmarshal number into Go struct field OrganisationInput.uri of type string\"}]}"
+  },
+  "organisatie zonder content-type": {
+    "status": 201,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"uri\":\"https://voorbeelden.example.com/organisaties/nieuw\",\"label\":\"Nieuwe organisatie\"}"
+  },
+  "organisatie zonder label": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"label is verplicht wanneer TOOI geen label levert\",\"errors\":[{\"in\":\"body\",\"location\":\"label\",\"code\":\"label\",\"detail\":\"Vul label in wanneer TOOI geen label oplevert\"}]}"
+  },
+  "organisaties": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Total-Count": [
+        "2"
+      ]
+    },
+    "body": "[{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}}]"
+  },
+  "organisaties lege database": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Total-Count": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "organisaties met query": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Total-Count": [
+        "2"
+      ]
+    },
+    "body": "[{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}}]"
+  },
+  "organisaties slash": {
+    "status": 301,
+    "headers": {
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "text/html; charset=utf-8"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Location": [
+        "/v1/organisations"
+      ]
+    },
+    "body": "\u003ca href=\"/v1/organisations\"\u003eMoved Permanently\u003c/a\u003e.\n\n"
+  },
+  "panic": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic feed": {
+    "status": 500,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": ""
+  },
+  "panic met origin": {
+    "status": 500,
+    "headers": {
+      "Access-Control-Allow-Origin": [
+        "*"
+      ],
+      "Access-Control-Expose-Headers": [
+        "Api-Version"
+      ],
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Vary": [
+        "Accept"
+      ]
+    },
+    "body": ""
+  },
+  "postman": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Disposition": [
+        "attachment; filename=\"alpha-api.postman_collection.json\""
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"info\":{\"name\":\"Alpha API\"}}"
+  },
+  "postman onbekende api": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Postman artifact not found\",\"errors\":[{\"in\":\"path\",\"location\":\"bestaat-niet\",\"code\":\"not_found\",\"detail\":\"Postman artifact not found\"}]}"
+  },
+  "postman ontbreekt": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource Not Found\",\"status\":404,\"detail\":\"Postman artifact not found\",\"errors\":[{\"in\":\"path\",\"location\":\"api-bravo\",\"code\":\"not_found\",\"detail\":\"Postman artifact not found\"}]}"
+  },
+  "root": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "search": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis/_search?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=1\u0026perPage=10\u0026q=alpha\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-alpha\",\"oasUrl\":\"https://voorbeelden.example.com/apis/alpha/openapi.json\",\"title\":\"Alpha API\",\"summary\":\"Eerste API met een link \\u003c\\u0026\",\"description\":\"Eerste **API** met een [link](https://example.com) \\u003c\\u0026\\u003e\",\"contact\":{\"name\":\"Team Alpha\",\"url\":\"https://example.com/alpha\",\"email\":\"alpha@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/a\",\"label\":\"Organisatie A\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/a\"}}},\"adrScore\":90,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-alpha\"}},\"lifecycle\":{\"status\":\"active\",\"version\":\"1.10.0\"}}]"
+  },
+  "search lege q": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "search organisatie": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis/_search?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u0026q=api\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis/_search?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u0026q=api\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis/_search?organisation=https%3A%2F%2Fvoorbeelden.example.com%2Forganisaties%2Fb\u0026page=1\u0026perPage=10\u0026q=api\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "1"
+      ],
+      "Total-Pages": [
+        "1"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "search page geen getal": {
+    "status": 400,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Request validation failed\",\"status\":400,\"detail\":\"Invalid input voor update\",\"errors\":[{\"in\":\"body\",\"location\":\"body\",\"code\":\"body\",\"detail\":\"expected 'page' to be of type int\"}]}"
+  },
+  "search paginering": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "2"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Link": [
+        "\u003chttp://\u003chost\u003e/v1/apis/_search?page=1\u0026perPage=1\u0026q=api\u003e; rel=\"first\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=1\u0026perPage=1\u0026q=api\u003e; rel=\"prev\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=2\u0026perPage=1\u0026q=api\u003e; rel=\"self\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=3\u0026perPage=1\u0026q=api\u003e; rel=\"next\", \u003chttp://\u003chost\u003e/v1/apis/_search?page=4\u0026perPage=1\u0026q=api\u003e; rel=\"last\""
+      ],
+      "Per-Page": [
+        "1"
+      ],
+      "Total-Count": [
+        "4"
+      ],
+      "Total-Pages": [
+        "4"
+      ]
+    },
+    "body": "[{\"id\":\"api-bravo\",\"oasUrl\":\"https://voorbeelden.example.com/apis/bravo/openapi.yaml\",\"title\":\"Bravo API\",\"summary\":\"Verouderde API\",\"description\":\"Verouderde API\",\"contact\":{\"name\":\"Team Bravo\",\"email\":\"bravo@example.com\"},\"organisation\":{\"uri\":\"https://voorbeelden.example.com/organisaties/b\",\"label\":\"Organisatie B\",\"_links\":{\"apis\":{\"href\":\"/v1/apis?organisation=https://voorbeelden.example.com/organisaties/b\"}}},\"adrScore\":60,\"_links\":{\"self\":{\"href\":\"/v1/apis/api-bravo\"}},\"lifecycle\":{\"status\":\"sunset\",\"version\":\"2.0.0\",\"sunset\":\"2099-12-31\",\"deprecated\":\"2020-01-01\"}}]"
+  },
+  "search zonder q": {
+    "status": 200,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/json; charset=utf-8"
+      ],
+      "Current-Page": [
+        "1"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ],
+      "Per-Page": [
+        "10"
+      ],
+      "Total-Count": [
+        "0"
+      ],
+      "Total-Pages": [
+        "0"
+      ]
+    },
+    "body": "[]"
+  },
+  "v1": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  },
+  "v1 health": {
+    "status": 404,
+    "headers": {
+      "Api-Version": [
+        "1.0.0"
+      ],
+      "Content-Length": [
+        "\u003clength\u003e"
+      ],
+      "Content-Type": [
+        "application/problem+json"
+      ],
+      "Date": [
+        "\u003ctime\u003e"
+      ]
+    },
+    "body": "{\"title\":\"Resource does not exist\",\"status\":404,\"detail\":\"Resource does not exist\"}"
+  }
+}

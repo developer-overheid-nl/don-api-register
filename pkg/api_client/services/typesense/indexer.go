@@ -7,7 +7,7 @@ import (
 
 	httpclient "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/httpclient"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	commontypesense "github.com/developer-overheid-nl/don-register-common/typesense"
+	commontypesense "github.com/developer-overheid-nl/don-register-common/v2/typesense"
 )
 
 const (

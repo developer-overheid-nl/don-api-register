@@ -6,11 +6,11 @@ import (
 
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
+	"github.com/developer-overheid-nl/don-register-common/v2/shortid"
 	"github.com/google/uuid"
 	yaml "github.com/pb33f/go-yaml"
 	v3 "github.com/pb33f/libopenapi/datamodel/high/v3"
 	"github.com/pb33f/libopenapi/orderedmap"
-	"github.com/teris-io/shortid"
 )
 
 // CorsGet performs a GET request including an Origin header.
@@ -66,6 +66,8 @@ func AuthTypeFromSpec(spec *v3.Document) string {
 }
 
 // extString safely extracts a string extension (e.g. x-sunset) from pb33f YAML node map.
+// libopenapi geeft extensies als *yaml.Node van github.com/pb33f/go-yaml; daarom
+// gebruiken we hier dat pakket en niet go.yaml.in/yaml/v3.
 func extString(m *orderedmap.Map[string, *yaml.Node], key string) string {
 	if m == nil {
 		return ""
@@ -178,7 +180,7 @@ func populateApiFromSpec(api *models.Api, spec *v3.Document, requestBody models.
 // BuildApi constructs a models.Api based on the OpenAPI spec (pb33f v3) and request body.
 func BuildApi(spec *v3.Document, requestBody models.ApiPost, label string) *models.Api {
 	api := &models.Api{
-		Id: shortid.MustGenerate(),
+		Id: shortid.New(),
 	}
 
 	populateApiFromSpec(api, spec, requestBody, label)

@@ -18,7 +18,7 @@ import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/pb33f/libopenapi"
 	"github.com/pb33f/libopenapi/datamodel"
-	"go.yaml.in/yaml/v4"
+	"go.yaml.in/yaml/v3"
 )
 
 type FetchOpts = models.FetchOpts

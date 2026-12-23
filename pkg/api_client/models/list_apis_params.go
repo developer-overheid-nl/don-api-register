@@ -3,18 +3,18 @@ package models
 import "strings"
 
 type ListApisParams struct {
-	Page         int      `query:"page"`
-	PerPage      int      `query:"perPage"`
-	Organisation []string `query:"organisation"`
-	Query        string   `query:"q"`
-	Ids          *string  `query:"ids"`
-	Status       []string `query:"status"`
-	OasVersion   []string `query:"oasVersion"`
-	Version      []string `query:"version"`
-	AdrScore     []string `query:"adrScore"`
-	Auth         []string `query:"auth"`
-	SortBy       string   `query:"sortBy"`
-	SortOrder    string   `query:"sortOrder"`
+	Page         int
+	PerPage      int
+	Organisation []string
+	Query        string
+	Ids          *string
+	Status       []string
+	OasVersion   []string
+	Version      []string
+	AdrScore     []string
+	Auth         []string
+	SortBy       string
+	SortOrder    string
 	BaseURL      string
 }
 

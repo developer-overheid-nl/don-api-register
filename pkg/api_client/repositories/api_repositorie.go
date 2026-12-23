@@ -10,8 +10,8 @@ import (
 	"time"
 
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	commonpagination "github.com/developer-overheid-nl/don-register-common/pagination"
-	commonquery "github.com/developer-overheid-nl/don-register-common/query"
+	commonpagination "github.com/developer-overheid-nl/don-register-common/v2/pagination"
+	commonquery "github.com/developer-overheid-nl/don-register-common/v2/query"
 	"gorm.io/gorm"
 )
 

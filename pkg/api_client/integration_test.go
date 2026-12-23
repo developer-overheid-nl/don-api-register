@@ -4,15 +4,11 @@ import (
 	"bytes"
 	"context"
 	"encoding/json"
-	"errors"
 	"fmt"
 	"io"
 	"net/http"
 	"net/http/httptest"
 	"net/url"
-	"reflect"
-	"strings"
-	"sync"
 	"testing"
 	"time"
 
@@ -24,87 +20,12 @@ import (
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/repositories"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/services"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/testutil"
-	"github.com/gin-gonic/gin"
-	"github.com/go-playground/validator/v10"
 	"github.com/google/uuid"
-	"github.com/loopfz/gadgeto/tonic"
 	"github.com/stretchr/testify/require"
 	"gorm.io/driver/sqlite"
 	"gorm.io/gorm"
 	"gorm.io/gorm/logger"
 )
-
-var errorHookOnce sync.Once
-
-func setupErrorHook() {
-	errorHookOnce.Do(func() {
-		tonic.SetErrorHook(func(c *gin.Context, err error) (int, interface{}) {
-			var be tonic.BindError
-			if errors.As(err, &be) || isValidationErr(err) {
-				invalids := invalidParamsFromBinding(err, models.UpdateApiInput{})
-				apiErr := problem.NewBadRequest("body", "Invalid input voor update", invalids...)
-				c.Header("Content-Type", "application/problem+json")
-				return apiErr.Status, apiErr
-			}
-
-			if apiErr, ok := err.(problem.APIError); ok {
-				c.Header("Content-Type", "application/problem+json")
-				return apiErr.Status, apiErr
-			}
-
-			internal := problem.NewInternalServerError(err.Error())
-			c.Header("Content-Type", "application/problem+json")
-			return internal.Status, internal
-		})
-	})
-}
-
-func invalidParamsFromBinding(err error, sample any) []problem.InvalidParam {
-	var verrs validator.ValidationErrors
-	if !errors.As(err, &verrs) {
-		return []problem.InvalidParam{{Name: "body", Reason: err.Error()}}
-	}
-
-	t := reflect.TypeOf(sample)
-	if t.Kind() == reflect.Pointer {
-		t = t.Elem()
-	}
-
-	out := make([]problem.InvalidParam, 0, len(verrs))
-	for _, fe := range verrs {
-		name := fe.Field()
-		if f, ok := t.FieldByName(fe.StructField()); ok {
-			if tag := f.Tag.Get("json"); tag != "" && tag != "-" {
-				name = strings.Split(tag, ",")[0]
-			}
-		}
-		out = append(out, problem.InvalidParam{
-			Name:   name,
-			Reason: humanReason(fe),
-		})
-	}
-	return out
-}
-
-func humanReason(fe validator.FieldError) string {
-	switch fe.Tag() {
-	case "required":
-		return "is verplicht"
-	case "required_without", "required_without_all":
-		return "is verplicht wanneer geen OAS of lifecycle-datum is opgegeven"
-	case "datetime":
-		return "Moet een geldige datum zijn (YYYY-MM-DD)"
-	case "url":
-		return "Moet een geldige URL zijn (bijv. https://…)"
-	default:
-		return fe.Error()
-	}
-}
-
-func isValidationErr(err error) bool {
-	var verrs validator.ValidationErrors
-	return errors.As(err, &verrs)
-}
 
 type integrationEnv struct {
 	server  *httptest.Server
@@ -115,9 +36,6 @@ type integrationEnv struct {
 
 func newIntegrationEnv(t *testing.T) *integrationEnv {
 	t.Helper()
-
-	gin.SetMode(gin.TestMode)
-	setupErrorHook()
 
 	db, err := gorm.Open(sqlite.Open(":memory:"), &gorm.Config{
 		Logger: logger.Default.LogMode(logger.Silent),

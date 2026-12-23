@@ -7,7 +7,6 @@ import (
 
 	problem "github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/problem"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
-	"github.com/gin-gonic/gin"
 )
 
 const ApisJsonLdMediaType = "application/ld+json"
@@ -34,8 +33,8 @@ func AcceptsJsonLd(accept string) bool {
 }
 
 // RetrieveApiJsonLd handles GET /apis/:id with Accept: application/ld+json.
-func (c *APIsAPIController) RetrieveApiJsonLd(ctx *gin.Context, params *models.ApiParams) error {
-	api, err := c.Service.RetrieveApi(ctx.Request.Context(), params.Id)
+func (c *APIsAPIController) RetrieveApiJsonLd(w http.ResponseWriter, r *http.Request, params *models.ApiParams) error {
+	api, err := c.Service.RetrieveApi(r.Context(), params.Id)
 	if err != nil {
 		return err
 	}
@@ -66,6 +65,6 @@ func (c *APIsAPIController) RetrieveApiJsonLd(ctx *gin.Context, params *models.A
 	if err != nil {
 		return err
 	}
-	ctx.Data(http.StatusOK, ApisJsonLdMediaType, data)
+	writeData(w, http.StatusOK, ApisJsonLdMediaType, data)
 	return nil
 }

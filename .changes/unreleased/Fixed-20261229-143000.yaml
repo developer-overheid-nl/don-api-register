@@ -1,0 +1,3 @@
+kind: Fixed
+body: 'De API luistert direct na het starten: de eerste Typesense-sync draait nu op de achtergrond in plaats van vóór de server, en een mislukte sync stopt de API niet meer. `GET /v1/lint-results` gaf 500 (`extended protocol limited to 65535 parameters`) zodra er meer dan 65.535 lintmeldingen waren; messages en infos worden nu met een subquery opgehaald. De response is gelijk gebleven.'
+time: 2026-12-29T14:30:00+01:00

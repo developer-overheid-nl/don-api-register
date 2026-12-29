@@ -586,15 +586,44 @@ func (r *apiRepository) GetLintResults(ctx context.Context, apiID string) ([]mod
 	return results, nil
 }
 
+// ListLintResults geeft alle lintresultaten met hun messages en infos,
+// nieuwste eerst. Messages en infos worden met een subquery opgehaald in
+// plaats van met Preload: die maakt één IN-lijst met alle ids en loopt dan
+// tegen het maximale aantal queryparameters van Postgres (65.535) aan.
 func (r *apiRepository) ListLintResults(ctx context.Context) ([]models.LintResult, error) {
+	db := r.db.WithContext(ctx)
 	var results []models.LintResult
-	err := r.db.WithContext(ctx).
-		Preload("Messages").
-		Preload("Messages.Infos").
-		Order("created_at desc").
-		Find(&results).Error
-	if err != nil {
+	if err := db.Order("created_at desc").Find(&results).Error; err != nil {
 		return nil, err
+	}
+	if len(results) == 0 {
+		return results, nil
+	}
+
+	var messages []models.LintMessage
+	if err := db.Where("lint_result_id IN (?)", db.Model(&models.LintResult{}).Select("id")).
+		Find(&messages).Error; err != nil {
+		return nil, err
+	}
+	var infos []models.LintMessageInfo
+	if err := db.Where("lint_message_id IN (?)",
+		db.Model(&models.LintMessage{}).Select("id").
+			Where("lint_result_id IN (?)", db.Model(&models.LintResult{}).Select("id"))).
+		Find(&infos).Error; err != nil {
+		return nil, err
+	}
+
+	infosByMessage := make(map[string][]models.LintMessageInfo)
+	for _, info := range infos {
+		infosByMessage[info.LintMessageID] = append(infosByMessage[info.LintMessageID], info)
+	}
+	messagesByResult := make(map[string][]models.LintMessage)
+	for _, m := range messages {
+		m.Infos = infosByMessage[m.ID]
+		messagesByResult[m.LintResultID] = append(messagesByResult[m.LintResultID], m)
+	}
+	for i := range results {
+		results[i].Messages = messagesByResult[results[i].ID]
 	}
 	return results, nil
 }

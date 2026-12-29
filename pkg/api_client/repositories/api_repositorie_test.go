@@ -2,6 +2,7 @@ package repositories_test
 
 import (
 	"context"
+	"fmt"
 	"testing"
 	"time"
 
@@ -589,4 +590,35 @@ func TestApiRepository_ServerAndArtifactLifecycle(t *testing.T) {
 	missing, err := repo.GetOasArtifact(ctx, api.Id, "3.1", "json")
 	require.NoError(t, err)
 	assert.Nil(t, missing)
+}
+
+func TestApiRepository_ListLintResultsManyMessages(t *testing.T) {
+	db := setupDB(t)
+	repo := repositories.NewApiRepository(db)
+	ctx := context.Background()
+
+	// Meer messages dan het maximale aantal queryparameters (SQLite 32.766,
+	// Postgres 65.535): het preloaden mag niet één IN-lijst met alle ids maken.
+	const n = 33000
+	require.NoError(t, db.Create(&models.LintResult{ID: "lr-1", ApiID: "api-1", CreatedAt: time.Now()}).Error)
+	msgs := make([]models.LintMessage, n)
+	for i := range msgs {
+		msgs[i] = models.LintMessage{ID: fmt.Sprintf("m-%05d", i), LintResultID: "lr-1", Code: "rule"}
+	}
+	require.NoError(t, db.CreateInBatches(msgs, 1000).Error)
+	require.NoError(t, db.Create(&models.LintMessageInfo{ID: "i-1", LintMessageID: "m-00042", Message: "info"}).Error)
+
+	results, err := repo.ListLintResults(ctx)
+	require.NoError(t, err)
+	require.Len(t, results, 1)
+	require.Len(t, results[0].Messages, n)
+	var infos int
+	for _, m := range results[0].Messages {
+		infos += len(m.Infos)
+		if m.ID == "m-00042" {
+			require.Len(t, m.Infos, 1)
+			assert.Equal(t, "info", m.Infos[0].Message)
+		}
+	}
+	assert.Equal(t, 1, infos)
 }

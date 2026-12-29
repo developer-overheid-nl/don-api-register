@@ -1,0 +1,3 @@
+kind: Security
+body: 'Een OAS kan geen bestanden van de server en geen interne adressen meer opleveren: `$ref` naar bestanden is uit, en `oasUrl` en externe `$ref`s worden alleen van publieke adressen opgehaald (geen loopback, privénetwerken of cloud-metadata; ook gecontroleerd na DNS en redirects).'
+time: 2026-12-29T17:00:00.000000+01:00

@@ -14,6 +14,8 @@ import (
 	"strings"
 	"sync"
 
+	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/safehttp"
+
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/helpers/tools"
 	"github.com/developer-overheid-nl/don-api-register/pkg/api_client/models"
 	"github.com/pb33f/libopenapi"
@@ -182,9 +184,12 @@ func yamlNodeHasCycle(node *yaml.Node, visiting, visited map[*yaml.Node]bool) bo
 
 func parseValidateAndHash(raw []byte, contentType string) (*OASResult, error) {
 	// 2) libopenapi config voor (remote) refs
+	// Geen bestanden van de server lezen, en externe refs alleen van
+	// publieke adressen ophalen (zie safehttp).
 	cfg := datamodel.DocumentConfiguration{
 		AllowRemoteReferences:         true,
-		AllowFileReferences:           true,
+		AllowFileReferences:           false,
+		RemoteURLHandler:              safehttp.Client.Get,
 		IgnoreArrayCircularReferences: true,
 	}
 
@@ -288,7 +293,7 @@ func fetchRawOAS(ctx context.Context, input tools.OASInput, opts FetchOpts) ([]b
 	}
 	cli := opts.HTTPClient
 	if cli == nil {
-		cli = http.DefaultClient
+		cli = safehttp.Client
 	}
 	origins := []string{opts.Origin}
 	if opts.Origin != "" {
